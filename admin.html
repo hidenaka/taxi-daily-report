@@ -244,7 +244,7 @@ if (location.hostname.includes('-dev')) {
       <input class="input" id="companyResponsibilityShifts" type="number" step="1" value="11">
 
       <label class="muted" style="margin-top:8px;display:block;">インセンティブ 閾値売上（税抜）</label>
-      <input class="input" id="companyPremiumThreshold" type="number" step="1000" value="80000">
+      <input class="input" id="companyPremiumThreshold" type="number" step="1000" value="85000">
 
       <label class="muted" style="margin-top:8px;display:block;">インセンティブ 額（出番あたり）</label>
       <input class="input" id="companyPremiumAmount" type="number" step="100" value="2000">
@@ -363,12 +363,12 @@ import { getMyUserId } from './js/storage.js?v=2';
 import { adminBatchSaveDrives, listAnonymousUsers, countUserDrives, adminDeleteUserDoc, listAllUsersWithStats, getConfigForUser, adminSaveConfigForUser, listAllSubscriptions, adminGetSubscription, adminSaveSubscription, adminListCompanies, adminSaveCompany, adminListSetupRequests, adminImportSetupRequest, adminSetUserCompany } from './js/firebase-storage.js?v=2';
 import { DEFAULT_CONFIG } from './js/default-config.js?v=2';
 import { buildCompanyDoc, buildCompanySignupUrl } from './js/admin-companies.js?v=3';
-import { renderQrSvg, downloadQrPng } from './js/qr-code.js?b=f1be10f28e74';
-import { parseFormattedReport } from './js/parser.js?b=f1be10f28e74';
-import { renderLegalFooter } from './js/legal-footer.js?b=f1be10f28e74';
-import { SUBSCRIPTION_STATUSES, SUBSCRIPTION_STATUS_LABELS, GRANDFATHERED_USERS, isGrandfathered, buildGrandfatheredSubscription, adminBuildSubscriptionPayload, formatStatus } from './js/subscription-state.js?b=f1be10f28e74';
+import { renderQrSvg, downloadQrPng } from './js/qr-code.js?b=49dcc81ce72b';
+import { parseFormattedReport } from './js/parser.js?b=49dcc81ce72b';
+import { renderLegalFooter } from './js/legal-footer.js?b=49dcc81ce72b';
+import { SUBSCRIPTION_STATUSES, SUBSCRIPTION_STATUS_LABELS, GRANDFATHERED_USERS, isGrandfathered, buildGrandfatheredSubscription, adminBuildSubscriptionPayload, formatStatus } from './js/subscription-state.js?b=49dcc81ce72b';
 import { buildAssignActions, formatAssignConfirm, adminSubStatusBadge } from './js/admin-assign-company.js?v=2';
-import { sortUsersByCreatedAtDesc } from './js/admin-user-list.js?b=f1be10f28e74';
+import { sortUsersByCreatedAtDesc } from './js/admin-user-list.js?b=49dcc81ce72b';
 
 const loginSection = document.getElementById('loginSection');
 const adminContent = document.getElementById('adminContent');
@@ -542,10 +542,7 @@ document.getElementById('createUserBtn').onclick = async () => {
         fixedRate: 0.55,
         rateTable: rateTable,
         extraRate: 0.62,
-        premiumIncentive: {
-          thresholdSalesExclTax: 80000,
-          amountPerShift: 2000
-        },
+        premiumIncentive: JSON.parse(JSON.stringify(DEFAULT_CONFIG.premiumIncentive)),
         responsibilityShifts: parseInt(document.getElementById('responsibilityShiftsInput').value) || 11,
         defaults: {
           vehicleType: document.getElementById('vehicleTypeSelect').value || 'japantaxi',
@@ -1316,9 +1313,9 @@ function fillCompanyForm(c, isNew) {
   document.getElementById('companyTakeHomeRate').value = c.takeHomeRate ?? 0.75;
   document.getElementById('companyResponsibilityShifts').value = c.responsibilityShifts ?? 11;
   document.getElementById('companyPremiumThreshold').value =
-    c.premiumIncentive?.thresholdSalesExclTax ?? 80000;
+    c.premiumIncentive?.thresholdSalesExclTax ?? DEFAULT_CONFIG.premiumIncentive.thresholdSalesExclTax;
   document.getElementById('companyPremiumAmount').value =
-    c.premiumIncentive?.amountPerShift ?? 2000;
+    c.premiumIncentive?.amountPerShift ?? DEFAULT_CONFIG.premiumIncentive.amountPerShift;
   document.getElementById('companyDefaultRecArea').value = c.defaultRecArea || '';
   renderRateTable(c.rateTable || DEFAULT_CONFIG.rateTable,
     'companyRateTableEditor', 'companyRate1213');
@@ -1635,8 +1632,8 @@ function loadIntoCompanyForm(item) {
   document.getElementById('companyPayrollMode').value = cfg.payrollMode || 'fixed_rate';
   document.getElementById('companyTakeHomeRate').value = cfg.takeHomeRate ?? 0.75;
   document.getElementById('companyResponsibilityShifts').value = cfg.responsibilityShifts ?? 11;
-  document.getElementById('companyPremiumThreshold').value = cfg.premiumIncentive?.thresholdSalesExclTax ?? 80000;
-  document.getElementById('companyPremiumAmount').value = cfg.premiumIncentive?.amountPerShift ?? 2000;
+  document.getElementById('companyPremiumThreshold').value = cfg.premiumIncentive?.thresholdSalesExclTax ?? DEFAULT_CONFIG.premiumIncentive.thresholdSalesExclTax;
+  document.getElementById('companyPremiumAmount').value = cfg.premiumIncentive?.amountPerShift ?? DEFAULT_CONFIG.premiumIncentive.amountPerShift;
   if (cfg.payrollMode === 'fixed_rate') {
     document.getElementById('companyFixedRate').value = cfg.fixedRate ?? 0.55;
   }

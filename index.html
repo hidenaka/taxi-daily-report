@@ -182,25 +182,25 @@ if (location.hostname.includes('-dev')) {
 <button class="fab" onclick="location.href='input.html'" style="display:none;">＋</button>
 <div id="navHost"></div>
 <script type="module">
-import { renderBottomNav, formatYen, formatDate, currentBillingPeriod, formatBillingPeriod, shiftBillingPeriod, getBillingPeriodRange, todayIso, toLocalIso } from './js/app.js?b=f1be10f28e74';
-import { getConfig, getDrivesForMonth, flushPendingQueue, saveConfig } from './js/storage.js?b=f1be10f28e74';
-import { DEFAULT_CONFIG } from './js/default-config.js?b=f1be10f28e74';
-import { calcTotalPay, calcDailySales, isApproxSales, calcMonthlySales, findTierIdx, findNextHigherRateTier, findNextLowerRateTier, requiredUniformSales, predictMonthly, simulateMonthlySplit, tierBasisDrives, tierBasisSalesExcl } from './js/payroll.js?b=f1be10f28e74';
-import { METRIC_CATALOG, METRIC_GROUPS, resolveMetrics } from './js/home-metrics.js?b=f1be10f28e74';
-import { isHoliday } from './js/jp-holidays.js?b=f1be10f28e74';
-import { calcTimeBreakdown, formatMin, isSummaryOnly, calcPeriodBreakdown, calcZoneBreakdown, getShiftZones, PERIOD_LABELS, dowOf, DOW_LABELS } from './js/chart-helpers.js?b=f1be10f28e74';
-import { processInvite } from './js/invite-crypto.js?b=f1be10f28e74';
-import { renderLegalFooter } from './js/legal-footer.js?b=f1be10f28e74';
-import { getSubscription, requiresOnboarding, isCanceledOrUnpaid, formatStatus } from './js/subscription-state.js?b=f1be10f28e74';
-import { isBillingFrozen } from './js/access-control.js?b=f1be10f28e74';
-import { isEmailAuth, waitForAuth, getUserId } from './js/firebase-auth.js?b=f1be10f28e74';
-import { auth } from './js/firebase-init.js?b=f1be10f28e74';
+import { renderBottomNav, formatYen, formatDate, currentBillingPeriod, formatBillingPeriod, shiftBillingPeriod, getBillingPeriodRange, todayIso, toLocalIso } from './js/app.js?b=49dcc81ce72b';
+import { getConfig, getDrivesForMonth, flushPendingQueue, saveConfig } from './js/storage.js?b=49dcc81ce72b';
+import { DEFAULT_CONFIG } from './js/default-config.js?b=49dcc81ce72b';
+import { calcTotalPay, calcDailySales, isApproxSales, calcMonthlySales, findTierIdx, findNextHigherRateTier, findNextLowerRateTier, requiredUniformSales, predictMonthly, simulateMonthlySplit, tierBasisDrives, tierBasisSalesExcl } from './js/payroll.js?b=49dcc81ce72b';
+import { METRIC_CATALOG, METRIC_GROUPS, resolveMetrics } from './js/home-metrics.js?b=49dcc81ce72b';
+import { isHoliday } from './js/jp-holidays.js?b=49dcc81ce72b';
+import { calcTimeBreakdown, formatMin, isSummaryOnly, calcPeriodBreakdown, calcZoneBreakdown, getShiftZones, PERIOD_LABELS, dowOf, DOW_LABELS } from './js/chart-helpers.js?b=49dcc81ce72b';
+import { processInvite } from './js/invite-crypto.js?b=49dcc81ce72b';
+import { renderLegalFooter } from './js/legal-footer.js?b=49dcc81ce72b';
+import { getSubscription, requiresOnboarding, isCanceledOrUnpaid, formatStatus } from './js/subscription-state.js?b=49dcc81ce72b';
+import { isBillingFrozen } from './js/access-control.js?b=49dcc81ce72b';
+import { isEmailAuth, waitForAuth, getUserId } from './js/firebase-auth.js?b=49dcc81ce72b';
+import { auth } from './js/firebase-init.js?b=49dcc81ce72b';
 import { onAuthStateChanged } from 'https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js';
-import { getPlannedVehicle, pruneOrphanVehicles, countMonthlyShifts, isRosterDayOff } from './js/planned-shifts.js?b=f1be10f28e74';
-import { checkInviteAndWarn, fetchCompanyExists, loadInviteSlug, loadReferrer, shouldRedirectInviteToSignup, buildSignupRedirectUrl } from './js/invite-url.js?b=f1be10f28e74';
-import { shouldShowFirstRunCard, shouldMarkHasDrive, isExistingLocalRealUser } from './js/first-run.js?b=f1be10f28e74';
-import './js/help-video.js?b=f1be10f28e74';
-import { showLoadError } from './js/load-error-banner.js?b=f1be10f28e74';
+import { getPlannedVehicle, pruneOrphanVehicles, countMonthlyShifts, isRosterDayOff } from './js/planned-shifts.js?b=49dcc81ce72b';
+import { checkInviteAndWarn, fetchCompanyExists, loadInviteSlug, loadReferrer, shouldRedirectInviteToSignup, buildSignupRedirectUrl } from './js/invite-url.js?b=49dcc81ce72b';
+import { shouldShowFirstRunCard, shouldMarkHasDrive, isExistingLocalRealUser } from './js/first-run.js?b=49dcc81ce72b';
+import './js/help-video.js?b=49dcc81ce72b';
+import { showLoadError } from './js/load-error-banner.js?b=49dcc81ce72b';
 
 // 暗号化招待リンク処理は GitHub 版専用のためスキップ（Firebase 版）
 const inviteProcessed = false;
@@ -1615,7 +1615,7 @@ function pickWeatherIcon(w) {
 load().catch(showLoadError);
 </script>
 <script type="module">
-import { isCoachEnabled } from './js/coach/coach-flag.js?b=f1be10f28e74';
+import { isCoachEnabled } from './js/coach/coach-flag.js?b=49dcc81ce72b';
 const _ce = document.getElementById('coachEntryCard');
 if (_ce && isCoachEnabled()) _ce.style.display = '';
 </script>

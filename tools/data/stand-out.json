@@ -1,21 +1,21 @@
 {
- "generatedAt": "2026-12-05T07:57:30+09:00",
+ "generatedAt": "2026-12-05T07:51:32+09:00",
  "unit": "台",
  "bins30End": [
-  "06:27",
-  "06:57",
-  "07:27",
-  "07:57"
+  "06:21",
+  "06:51",
+  "07:21",
+  "07:51"
  ],
  "stalls": {
   "stall1": {
    "lastHour": 15,
-   "last30": 6,
+   "last30": 7,
    "bins30": [
-    2,
     3,
-    9,
-    6
+    2,
+    8,
+    7
    ],
    "countingSince": "2026-12-05T00:00:27+09:00",
    "forecast30": [
@@ -36,7 +36,7 @@
     8,
     8,
     7,
-    13,
+    12,
     0,
     0,
     0,
@@ -84,7 +84,7 @@
    "typicalKind": "all",
    "delayBoost": null,
    "inQueue": 3,
-   "lastFrameAt": "2026-12-05T07:56:30+09:00",
+   "lastFrameAt": "2026-12-05T07:51:28+09:00",
    "status": "ok",
    "forecastEval": {
     "0": {
@@ -92,24 +92,24 @@
      "mae": 1.98
     },
     "1": {
-     "n": 1641,
+     "n": 1642,
      "mae": 1.98
     }
    }
   },
   "stall2": {
-   "lastHour": 12,
+   "lastHour": 11,
    "last30": 9,
    "bins30": [
-    3,
-    1,
-    3,
+    2,
+    2,
+    2,
     9
    ],
    "countingSince": "2026-12-05T00:00:27+09:00",
    "forecast30": [
     6,
-    7
+    6
    ],
    "forecastWeights": [
     0.316,
@@ -125,7 +125,7 @@
     10,
     10,
     3,
-    12,
+    11,
     0,
     0,
     0,
@@ -172,8 +172,8 @@
    "typicalDays": 42,
    "typicalKind": "all",
    "delayBoost": null,
-   "inQueue": 1,
-   "lastFrameAt": "2026-12-05T07:57:31+09:00",
+   "inQueue": 0,
+   "lastFrameAt": "2026-12-05T07:51:28+09:00",
    "status": "ok",
    "forecastEval": {
     "0": {
@@ -187,13 +187,13 @@
    }
   },
   "stall3": {
-   "lastHour": 16,
-   "last30": 8,
+   "lastHour": 17,
+   "last30": 7,
    "bins30": [
-    7,
     8,
-    8,
-    8
+    5,
+    10,
+    7
    ],
    "countingSince": "2026-12-05T00:00:27+09:00",
    "forecast30": [
@@ -214,7 +214,7 @@
     12,
     14,
     14,
-    16,
+    14,
     0,
     0,
     0,
@@ -261,8 +261,8 @@
    "typicalDays": 6,
    "typicalKind": "sat",
    "delayBoost": null,
-   "inQueue": 3,
-   "lastFrameAt": "2026-12-05T07:57:31+09:00",
+   "inQueue": 5,
+   "lastFrameAt": "2026-12-05T07:51:28+09:00",
    "status": "ok",
    "forecastEval": {
     "0": {
@@ -271,18 +271,18 @@
     },
     "1": {
      "n": 1642,
-     "mae": 2.08
+     "mae": 2.09
     }
    }
   },
   "stall4": {
    "lastHour": 17,
-   "last30": 5,
+   "last30": 7,
    "bins30": [
-    13,
     11,
-    12,
-    5
+    13,
+    10,
+    7
    ],
    "countingSince": "2026-12-05T00:02:28+09:00",
    "forecast30": [
@@ -303,7 +303,7 @@
     9,
     17,
     24,
-    16,
+    15,
     0,
     0,
     0,
@@ -351,7 +351,7 @@
    "typicalKind": "all",
    "delayBoost": null,
    "inQueue": 3,
-   "lastFrameAt": "2026-12-05T07:57:31+09:00",
+   "lastFrameAt": "2026-12-05T07:51:28+09:00",
    "status": "ok",
    "forecastEval": {
     "0": {
