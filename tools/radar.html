@@ -476,7 +476,7 @@
 </head>
 <body>
   <script type="module">
-    import { enforceAccess } from '../js/access-control.js?b=432f7d96d8db';
+    import { enforceAccess } from '../js/access-control.js?b=f1be10f28e74';
     if (!(await enforceAccess('core', { redirect: '../subscribe.html' }))) {
       throw new Error('access-denied: redirected');
     }
@@ -514,7 +514,7 @@
     document.addEventListener('visibilitychange', () => { if (!document.hidden) fitAppHeight(); });
     if (window.visualViewport) window.visualViewport.addEventListener('resize', fitAppHeight);
   </script>
-  <script src="../vendor/maplibre/maplibre-gl.js?b=432f7d96d8db"></script>
+  <script src="../vendor/maplibre/maplibre-gl.js?b=f1be10f28e74"></script>
 
   <nav class="app-tabs" role="tablist" aria-label="アプリ切替">
     <a href="./" class="app-tab">⏱ 乗務タイマー</a>
@@ -524,7 +524,7 @@
     <a href="stands.html" id="tab-stands" class="app-tab" style="display:none">📍 乗り場</a>
   </nav>
 
-  <script type="module" src="js/stands-tab.js?b=432f7d96d8db"></script>
+  <script type="module" src="js/stands-tab.js?b=f1be10f28e74"></script>
   <div id="radar-stage">
     <div id="radar-map"></div>
 
@@ -690,9 +690,9 @@
 
   <div id="navHost"></div>
   <script type="module">
-    import { renderBottomNav } from '../js/app.js?b=432f7d96d8db';
+    import { renderBottomNav } from '../js/app.js?b=f1be10f28e74';
     document.getElementById('navHost').innerHTML = renderBottomNav('tools', '../');
   </script>
-  <script type="module" src="js/radar-app.js?b=432f7d96d8db"></script>
+  <script type="module" src="js/radar-app.js?b=f1be10f28e74"></script>
 </body>
 </html>

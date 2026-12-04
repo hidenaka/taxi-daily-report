@@ -194,27 +194,27 @@ if (location.hostname.includes('-dev')) {
 </main>
 <div id="navHost"></div>
 <script type="module">
-import { renderBottomNav, formatYen, formatDateY, currentBillingPeriod, formatBillingPeriod, shiftBillingPeriod, toLocalIso } from './js/app.js?b=432f7d96d8db';
-import { showGpsPrivacyBanner } from './js/gps-privacy-banner.js?b=432f7d96d8db';
-import { isHoliday } from './js/jp-holidays.js?b=432f7d96d8db';
+import { renderBottomNav, formatYen, formatDateY, currentBillingPeriod, formatBillingPeriod, shiftBillingPeriod, toLocalIso } from './js/app.js?b=f1be10f28e74';
+import { showGpsPrivacyBanner } from './js/gps-privacy-banner.js?b=f1be10f28e74';
+import { isHoliday } from './js/jp-holidays.js?b=f1be10f28e74';
 showGpsPrivacyBanner();
-import { getDrivesForMonth, getDrivesForMonthCached, getAllDrives, getAllUsersDrivesForMonth, getAllUsersDrivesForMonthCached, listActiveUserIds, listActiveUserIdsCached, getMyUserId, getUserRoleMap, getUserRoleMapCached, getDrive, getConfig, getConfigCached, getMyAggregateAnalysisFlag, getMyConsecutiveShiftsCount } from './js/storage.js?b=432f7d96d8db';
-import { ACCESS_LEVELS, getAccessLevel, getAccessLimits, getNextThreshold } from './js/aggregate-access.js?b=432f7d96d8db';
+import { getDrivesForMonth, getDrivesForMonthCached, getAllDrives, getAllUsersDrivesForMonth, getAllUsersDrivesForMonthCached, listActiveUserIds, listActiveUserIdsCached, getMyUserId, getUserRoleMap, getUserRoleMapCached, getDrive, getConfig, getConfigCached, getMyAggregateAnalysisFlag, getMyConsecutiveShiftsCount } from './js/storage.js?b=f1be10f28e74';
+import { ACCESS_LEVELS, getAccessLevel, getAccessLimits, getNextThreshold } from './js/aggregate-access.js?b=f1be10f28e74';
 import {
   ensureActiveVehicleType,
   getActiveVehicleType,
   filterDrivesByVehicle,
   renderTodayVehicleToggle,
-} from './js/vehicle-filter.js?b=432f7d96d8db';
-import { hourlyDowEfficiency, peerMedianHourlyDow, dropoffAreaAnalysis, boardAreaStats, pickupAreaStats, dropoffHistoryAtArea, boardHistoryAtArea, buildNeighborMap, highValueAreas, highValueAreasByZone, boardHistoryAtAreaByZone, calcPaceAtElapsed, getPeriodKey, PERIOD_LABELS, DOW_LABELS, formatMin, dowOf, ZONE_PRESETS, getZoneAt, getZoneForElapsed, OFFICE_AREA, hourlyDowDailyValues, classifyEarning, stabilityTier, heatmapLegendHtml, heatmapFromCells } from './js/chart-helpers.js?b=432f7d96d8db';
-import { auth, db } from './js/firebase-init.js?b=432f7d96d8db';
-import { resolveWorkerBase, refreshPool, listMyGroups } from './js/group-client.js?b=432f7d96d8db';
-import { chooseInitialRecArea, filterRecAreaCandidates } from './js/rec-area.js?b=432f7d96d8db';
-import { areasNearPoint, pickupSpotsNear } from './js/area-geo.js?b=432f7d96d8db';
-import { renderLegalFooter } from './js/legal-footer.js?b=432f7d96d8db';
-import { enforceAccess } from './js/access-control.js?b=432f7d96d8db';
-import './js/help-toggle.js?b=432f7d96d8db';
-import './js/help-video.js?b=432f7d96d8db'; // ▶使い方動画のインライン展開プレイヤー
+} from './js/vehicle-filter.js?b=f1be10f28e74';
+import { hourlyDowEfficiency, peerMedianHourlyDow, dropoffAreaAnalysis, boardAreaStats, pickupAreaStats, dropoffHistoryAtArea, boardHistoryAtArea, buildNeighborMap, highValueAreas, highValueAreasByZone, boardHistoryAtAreaByZone, calcPaceAtElapsed, getPeriodKey, PERIOD_LABELS, DOW_LABELS, formatMin, dowOf, ZONE_PRESETS, getZoneAt, getZoneForElapsed, OFFICE_AREA, hourlyDowDailyValues, classifyEarning, stabilityTier, heatmapLegendHtml, heatmapFromCells } from './js/chart-helpers.js?b=f1be10f28e74';
+import { auth, db } from './js/firebase-init.js?b=f1be10f28e74';
+import { resolveWorkerBase, refreshPool, listMyGroups } from './js/group-client.js?b=f1be10f28e74';
+import { chooseInitialRecArea, filterRecAreaCandidates } from './js/rec-area.js?b=f1be10f28e74';
+import { areasNearPoint, pickupSpotsNear } from './js/area-geo.js?b=f1be10f28e74';
+import { renderLegalFooter } from './js/legal-footer.js?b=f1be10f28e74';
+import { enforceAccess } from './js/access-control.js?b=f1be10f28e74';
+import './js/help-toggle.js?b=f1be10f28e74';
+import './js/help-video.js?b=f1be10f28e74'; // ▶使い方動画のインライン展開プレイヤー
 
 const REC_AREA_LS_KEY = 'cabis_rec_area_last';
 const REC_AREA_FALLBACK = '千代田区丸の内';
