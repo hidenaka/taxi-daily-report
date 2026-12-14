@@ -78,8 +78,8 @@ if (location.hostname.includes('-dev')) {
 </main>
 <div id="navHost"></div>
 <script type="module">
-import { renderBottomNav, formatYen, todayIso, toLocalIso, currentBillingPeriod, getBillingPeriodRange, formatBillingPeriod, shiftBillingPeriod } from './js/app.js?b=49dcc81ce72b';
-import { getConfig, saveConfig, getDrivesForMonth } from './js/storage.js?b=49dcc81ce72b';
+import { renderBottomNav, formatYen, todayIso, toLocalIso, currentBillingPeriod, getBillingPeriodRange, formatBillingPeriod, shiftBillingPeriod } from './js/app.js?b=090abcd1a8ca';
+import { getConfig, saveConfig, getDrivesForMonth } from './js/storage.js?b=090abcd1a8ca';
 import {
   getShiftStateForDate,
   cycleShiftState,
@@ -87,11 +87,11 @@ import {
   getPlannedVehicle,
   pruneOrphanVehicles,
   countMonthlyShifts,
-} from './js/planned-shifts.js?b=49dcc81ce72b';
-import { renderLegalFooter } from './js/legal-footer.js?b=49dcc81ce72b';
-import { enforceAccess } from './js/access-control.js?b=49dcc81ce72b';
-import './js/help-video.js?b=49dcc81ce72b';
-import { showLoadError } from './js/load-error-banner.js?b=49dcc81ce72b';
+} from './js/planned-shifts.js?b=090abcd1a8ca';
+import { renderLegalFooter } from './js/legal-footer.js?b=090abcd1a8ca';
+import { enforceAccess } from './js/access-control.js?b=090abcd1a8ca';
+import './js/help-video.js?b=090abcd1a8ca';
+import { showLoadError } from './js/load-error-banner.js?b=090abcd1a8ca';
 
 if (!(await enforceAccess('core'))) {
   throw new Error('access-denied: redirected');
