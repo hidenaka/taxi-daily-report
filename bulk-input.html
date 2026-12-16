@@ -167,12 +167,12 @@ No,乗車,降車,時間,迎,乗車地,降車地,営Km,男,女,合計
 </main>
 <div id="navHost"></div>
 <script type="module">
-import { renderBottomNav } from './js/app.js?b=1a7f3cb5a123';
-import { parseFormattedReport } from './js/parser.js?b=1a7f3cb5a123';
-import { getFile, putFile } from './js/storage.js?b=1a7f3cb5a123';
-import { isValidUserId } from './js/userid.js?b=1a7f3cb5a123';
-import { renderLegalFooter } from './js/legal-footer.js?b=1a7f3cb5a123';
-import { enforceAccess } from './js/access-control.js?b=1a7f3cb5a123';
+import { renderBottomNav } from './js/app.js?b=61e9d1928b0c';
+import { parseFormattedReport } from './js/parser.js?b=61e9d1928b0c';
+import { getFile, putFile } from './js/storage.js?b=61e9d1928b0c';
+import { isValidUserId } from './js/userid.js?b=61e9d1928b0c';
+import { renderLegalFooter } from './js/legal-footer.js?b=61e9d1928b0c';
+import { enforceAccess } from './js/access-control.js?b=61e9d1928b0c';
 
 if (!(await enforceAccess('core'))) {
   throw new Error('access-denied: redirected');
