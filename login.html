@@ -184,12 +184,12 @@ if (location.hostname.includes('-dev')) {
   </div>
 </main>
 <script type="module">
-import { renderLegalFooter } from './js/legal-footer.js?b=61e9d1928b0c';
-import { waitForAuth, isEmailAuth, loginWithUserId, signUp } from './js/firebase-auth.js?b=61e9d1928b0c';
-import { loadInviteSlug, validateInviteSlug, fetchCompanyExists, checkInviteAndWarn } from './js/invite-url.js?b=61e9d1928b0c';
-import { generateSlug } from './js/slug-gen.js?b=61e9d1928b0c';
-import { validateSignupFields, buildNotifyPayload, postSignupNotify } from './js/signup-notify.js?b=61e9d1928b0c';
-import { billingApiBase } from './js/subscription-state.js?b=61e9d1928b0c';
+import { renderLegalFooter } from './js/legal-footer.js?b=11bba4292738';
+import { waitForAuth, isEmailAuth, loginWithUserId, signUp } from './js/firebase-auth.js?b=11bba4292738';
+import { loadInviteSlug, validateInviteSlug, fetchCompanyExists, checkInviteAndWarn } from './js/invite-url.js?b=11bba4292738';
+import { generateSlug } from './js/slug-gen.js?b=11bba4292738';
+import { validateSignupFields, buildNotifyPayload, postSignupNotify } from './js/signup-notify.js?b=11bba4292738';
+import { billingApiBase } from './js/subscription-state.js?b=11bba4292738';
 renderLegalFooter();
 
 // 招待URL `?company=<slug>` を捕捉・検証（完全招待制・decisions 6）。

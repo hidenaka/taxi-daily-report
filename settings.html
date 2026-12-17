@@ -316,28 +316,28 @@ if (location.hostname.includes('-dev')) {
   <button class="btn" id="saveConfigBtn" style="width:100%;">💾 設定を保存</button>
 </div>
 <script type="module">
-import { renderBottomNav } from './js/app.js?b=61e9d1928b0c';
-import { showGpsPrivacyBanner } from './js/gps-privacy-banner.js?b=61e9d1928b0c';
+import { renderBottomNav } from './js/app.js?b=11bba4292738';
+import { showGpsPrivacyBanner } from './js/gps-privacy-banner.js?b=11bba4292738';
 showGpsPrivacyBanner();
-import { getConfig, saveConfig, getDrivesForMonth, getMyUserId, setMyUserId, getUserRoleMap, getMyAggregateAnalysisFlag, setMyAggregateAnalysisFlag, getMyConsecutiveShiftsCount } from './js/storage.js?b=61e9d1928b0c';
-import { ACCESS_LEVELS, getAccessLevel, getNextThreshold } from './js/aggregate-access.js?b=61e9d1928b0c';
-import { buildReferralUrl } from './js/admin-companies.js?b=61e9d1928b0c';
-import { getMyCompanyId } from './js/storage.js?b=61e9d1928b0c';
-import { renderQrSvg, downloadQrPng } from './js/qr-code.js?b=61e9d1928b0c';
-import { isValidUserId } from './js/userid.js?b=61e9d1928b0c';
-import { DEFAULT_CONFIG } from './js/default-config.js?b=61e9d1928b0c';
-import { calcTotalPay } from './js/payroll.js?b=61e9d1928b0c';
-import { isEmailAuth, logout, loginWithUserId, getCurrentUser, initAuth, waitForAuth, setViewAs, getViewAsUserId, clearViewAs } from './js/firebase-auth.js?b=61e9d1928b0c';
-import { resolveAuthBadge } from './js/auth-state.js?b=61e9d1928b0c';
-import { renderLegalFooter } from './js/legal-footer.js?b=61e9d1928b0c';
-import './js/help-toggle.js?b=61e9d1928b0c';
+import { getConfig, saveConfig, getDrivesForMonth, getMyUserId, setMyUserId, getUserRoleMap, getMyAggregateAnalysisFlag, setMyAggregateAnalysisFlag, getMyConsecutiveShiftsCount } from './js/storage.js?b=11bba4292738';
+import { ACCESS_LEVELS, getAccessLevel, getNextThreshold } from './js/aggregate-access.js?b=11bba4292738';
+import { buildReferralUrl } from './js/admin-companies.js?b=11bba4292738';
+import { getMyCompanyId } from './js/storage.js?b=11bba4292738';
+import { renderQrSvg, downloadQrPng } from './js/qr-code.js?b=11bba4292738';
+import { isValidUserId } from './js/userid.js?b=11bba4292738';
+import { DEFAULT_CONFIG } from './js/default-config.js?b=11bba4292738';
+import { calcTotalPay } from './js/payroll.js?b=11bba4292738';
+import { isEmailAuth, logout, loginWithUserId, getCurrentUser, initAuth, waitForAuth, setViewAs, getViewAsUserId, clearViewAs } from './js/firebase-auth.js?b=11bba4292738';
+import { resolveAuthBadge } from './js/auth-state.js?b=11bba4292738';
+import { renderLegalFooter } from './js/legal-footer.js?b=11bba4292738';
+import './js/help-toggle.js?b=11bba4292738';
 import {
   getSubscription,
   cancelSubscription,
   requiresOnboarding,
   isCanceledOrUnpaid,
   formatStatus,
-} from './js/subscription-state.js?b=61e9d1928b0c';
+} from './js/subscription-state.js?b=11bba4292738';
 
 document.getElementById('navHost').innerHTML = renderBottomNav('settings');
 renderLegalFooter();

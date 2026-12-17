@@ -39,9 +39,9 @@ if ('serviceWorker' in navigator) {
   <a href="index.html" style="display:block;text-align:center;text-decoration:none;color:var(--primary);font-size:13px;">あとで（ホームへ進む）</a>
 </main>
 <script type="module">
-import { renderLegalFooter } from './js/legal-footer.js?b=61e9d1928b0c';
-import { getSubscription, formatStatus, isPaying } from './js/subscription-state.js?b=61e9d1928b0c';
-import { clearSubCache } from './js/sub-cache.js?b=61e9d1928b0c';
+import { renderLegalFooter } from './js/legal-footer.js?b=11bba4292738';
+import { getSubscription, formatStatus, isPaying } from './js/subscription-state.js?b=11bba4292738';
+import { clearSubCache } from './js/sub-cache.js?b=11bba4292738';
 renderLegalFooter();
 
 // Stripe Webhook による Firestore 反映には数秒のラグがあるため、数回ポーリングする。
