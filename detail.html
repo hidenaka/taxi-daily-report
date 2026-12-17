@@ -95,13 +95,13 @@ if (location.hostname.includes('-dev')) {
 </main>
 <div id="navHost"></div>
 <script type="module">
-import { renderBottomNav, formatYen, formatDate } from './js/app.js?b=11bba4292738';
-import { getDrive, listFiles, saveDriveSafe, deleteDrive } from './js/storage.js?b=11bba4292738';
-import { calcDailySales } from './js/payroll.js?b=11bba4292738';
-import { calcTimeBreakdown, hourlyActivity, calcPeriodBreakdown, calcZoneBreakdown, getShiftZones, PERIOD_LABELS, formatMin, timeToMinutes, isSummaryOnly } from './js/chart-helpers.js?b=11bba4292738';
-import { weatherEmoji } from './js/weather.js?b=11bba4292738';
-import { renderLegalFooter } from './js/legal-footer.js?b=11bba4292738';
-import { enforceAccess } from './js/access-control.js?b=11bba4292738';
+import { renderBottomNav, formatYen, formatDate } from './js/app.js?b=37c57af76b53';
+import { getDrive, listFiles, saveDriveSafe, deleteDrive } from './js/storage.js?b=37c57af76b53';
+import { calcDailySales } from './js/payroll.js?b=37c57af76b53';
+import { calcTimeBreakdown, hourlyActivity, calcPeriodBreakdown, calcZoneBreakdown, getShiftZones, PERIOD_LABELS, formatMin, timeToMinutes, isSummaryOnly } from './js/chart-helpers.js?b=37c57af76b53';
+import { weatherEmoji } from './js/weather.js?b=37c57af76b53';
+import { renderLegalFooter } from './js/legal-footer.js?b=37c57af76b53';
+import { enforceAccess } from './js/access-control.js?b=37c57af76b53';
 
 if (!(await enforceAccess('core'))) {
   throw new Error('access-denied: redirected');
