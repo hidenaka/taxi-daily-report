@@ -66,7 +66,7 @@ tbody tr{cursor:pointer}
 </head>
 <body>
   <script type="module">
-    import { enforceAccess } from '../js/access-control.js?b=37c57af76b53';
+    import { enforceAccess } from '../js/access-control.js?b=ff4f811877fe';
     if (!(await enforceAccess('core', { redirect: '../subscribe.html' }))) {
       throw new Error('access-denied: redirected');
     }
@@ -80,7 +80,7 @@ tbody tr{cursor:pointer}
     <a href="arrivals.html" class="app-tab active" aria-current="page">✈ 空港ツール</a>
     <a href="stands.html" id="tab-stands" class="app-tab" style="display:none">📍 乗り場</a>
   </nav>
-  <script type="module" src="js/stands-tab.js?b=37c57af76b53"></script>
+  <script type="module" src="js/stands-tab.js?b=ff4f811877fe"></script>
 
   <div class="terminal-tabs">
     <a href="arrivals.html" class="terminal-tab">到着便</a>
@@ -139,11 +139,11 @@ tbody tr{cursor:pointer}
 </div>
   </main>
 
-  <script type="module" src="./js/stand-days.js?b=37c57af76b53"></script>
+  <script type="module" src="./js/stand-days.js?b=ff4f811877fe"></script>
   <div id="navHost"></div>
   <script type="module">
-    import { renderBottomNav } from '../js/app.js?b=37c57af76b53';
-    import { showGpsPrivacyBanner } from '../js/gps-privacy-banner.js?b=37c57af76b53';
+    import { renderBottomNav } from '../js/app.js?b=ff4f811877fe';
+    import { showGpsPrivacyBanner } from '../js/gps-privacy-banner.js?b=ff4f811877fe';
     document.getElementById('navHost').innerHTML = renderBottomNav('tools', '../');
     showGpsPrivacyBanner();
   </script>

@@ -182,22 +182,22 @@ if (location.hostname.includes('-dev')) {
 <button class="fab" onclick="location.href='input.html'" style="display:none;">＋</button>
 <div id="navHost"></div>
 <script type="module">
-import { renderBottomNav, formatYen, formatDate, currentBillingPeriod, formatBillingPeriod, shiftBillingPeriod, getBillingPeriodRange, todayIso, toLocalIso } from './js/app.js?b=37c57af76b53';
-import { getConfig, getDrivesForMonth, flushPendingQueue, saveConfig } from './js/storage.js?b=37c57af76b53';
-import { DEFAULT_CONFIG } from './js/default-config.js?b=37c57af76b53';
-import { calcTotalPay, calcDailySales, isApproxSales, calcMonthlySales, findTierIdx, findNextHigherRateTier, findNextLowerRateTier, requiredUniformSales, predictMonthly, simulateMonthlySplit, tierBasisDrives, tierBasisSalesExcl } from './js/payroll.js?b=37c57af76b53';
-import { METRIC_CATALOG, METRIC_GROUPS, resolveMetrics } from './js/home-metrics.js?b=37c57af76b53';
-import { isHoliday } from './js/jp-holidays.js?b=37c57af76b53';
-import { calcTimeBreakdown, formatMin, isSummaryOnly, calcPeriodBreakdown, calcZoneBreakdown, getShiftZones, PERIOD_LABELS, dowOf, DOW_LABELS } from './js/chart-helpers.js?b=37c57af76b53';
-import { renderLegalFooter } from './js/legal-footer.js?b=37c57af76b53';
-import { getSubscription, requiresOnboarding, isCanceledOrUnpaid, formatStatus } from './js/subscription-state.js?b=37c57af76b53';
-import { isBillingFrozen } from './js/access-control.js?b=37c57af76b53';
-import { requireLogin, getUserId } from './js/firebase-auth.js?b=37c57af76b53';
-import { getPlannedVehicle, pruneOrphanVehicles, countMonthlyShifts, isRosterDayOff } from './js/planned-shifts.js?b=37c57af76b53';
-import { checkInviteAndWarn, fetchCompanyExists, loadInviteSlug, loadReferrer, buildSignupRedirectUrl } from './js/invite-url.js?b=37c57af76b53';
-import { shouldShowFirstRunCard, shouldMarkHasDrive } from './js/first-run.js?b=37c57af76b53';
-import './js/help-video.js?b=37c57af76b53';
-import { showLoadError } from './js/load-error-banner.js?b=37c57af76b53';
+import { renderBottomNav, formatYen, formatDate, currentBillingPeriod, formatBillingPeriod, shiftBillingPeriod, getBillingPeriodRange, todayIso, toLocalIso } from './js/app.js?b=ff4f811877fe';
+import { getConfig, getDrivesForMonth, flushPendingQueue, saveConfig } from './js/storage.js?b=ff4f811877fe';
+import { DEFAULT_CONFIG } from './js/default-config.js?b=ff4f811877fe';
+import { calcTotalPay, calcDailySales, isApproxSales, calcMonthlySales, findTierIdx, findNextHigherRateTier, findNextLowerRateTier, requiredUniformSales, predictMonthly, simulateMonthlySplit, tierBasisDrives, tierBasisSalesExcl } from './js/payroll.js?b=ff4f811877fe';
+import { METRIC_CATALOG, METRIC_GROUPS, resolveMetrics } from './js/home-metrics.js?b=ff4f811877fe';
+import { isHoliday } from './js/jp-holidays.js?b=ff4f811877fe';
+import { calcTimeBreakdown, formatMin, isSummaryOnly, calcPeriodBreakdown, calcZoneBreakdown, getShiftZones, PERIOD_LABELS, dowOf, DOW_LABELS } from './js/chart-helpers.js?b=ff4f811877fe';
+import { renderLegalFooter } from './js/legal-footer.js?b=ff4f811877fe';
+import { getSubscription, requiresOnboarding, isCanceledOrUnpaid, formatStatus } from './js/subscription-state.js?b=ff4f811877fe';
+import { isBillingFrozen } from './js/access-control.js?b=ff4f811877fe';
+import { requireLogin, getUserId } from './js/firebase-auth.js?b=ff4f811877fe';
+import { getPlannedVehicle, pruneOrphanVehicles, countMonthlyShifts, isRosterDayOff } from './js/planned-shifts.js?b=ff4f811877fe';
+import { checkInviteAndWarn, fetchCompanyExists, loadInviteSlug, loadReferrer, buildSignupRedirectUrl } from './js/invite-url.js?b=ff4f811877fe';
+import { shouldShowFirstRunCard, shouldMarkHasDrive } from './js/first-run.js?b=ff4f811877fe';
+import './js/help-video.js?b=ff4f811877fe';
+import { showLoadError } from './js/load-error-banner.js?b=ff4f811877fe';
 
 // 招待URLから来た場合は、未ログインなら登録画面を開く。通常起動はログイン画面。
 const urlParams = new URLSearchParams(location.search);
@@ -1557,7 +1557,7 @@ function pickWeatherIcon(w) {
 load().catch(showLoadError);
 </script>
 <script type="module">
-import { isCoachEnabled } from './js/coach/coach-flag.js?b=37c57af76b53';
+import { isCoachEnabled } from './js/coach/coach-flag.js?b=ff4f811877fe';
 const _ce = document.getElementById('coachEntryCard');
 if (_ce && isCoachEnabled()) _ce.style.display = '';
 </script>
