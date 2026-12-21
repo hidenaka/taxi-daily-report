@@ -53,8 +53,8 @@ if (location.hostname.includes('-dev')) {
 </main>
 
 <script type="module">
-import { requireLogin } from './js/firebase-auth.js?b=ff4f811877fe';
-import { db } from './js/firebase-init.js?b=ff4f811877fe';
+import { requireLogin } from './js/firebase-auth.js?b=7a21c83017cb';
+import { db } from './js/firebase-init.js?b=7a21c83017cb';
 import { doc, setDoc, writeBatch, getFirestore } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
 
 if (!(await requireLogin())) throw new Error('Login required');

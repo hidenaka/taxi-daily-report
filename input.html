@@ -157,13 +157,13 @@ if (location.hostname.includes('-dev')) {
 </main>
 <div id="navHost"></div>
 <script type="module">
-import { renderBottomNav, todayIso } from './js/app.js?b=ff4f811877fe';
-import { getConfig, getDrive, saveDriveSafe } from './js/storage.js?b=ff4f811877fe';
-import { fetchWeatherForDate } from './js/weather.js?b=ff4f811877fe';
-import { renderLegalFooter } from './js/legal-footer.js?b=ff4f811877fe';
-import { enforceAccess } from './js/access-control.js?b=ff4f811877fe';
-import './js/help-toggle.js?b=ff4f811877fe';
-import './js/help-video.js?b=ff4f811877fe';
+import { renderBottomNav, todayIso } from './js/app.js?b=7a21c83017cb';
+import { getConfig, getDrive, saveDriveSafe } from './js/storage.js?b=7a21c83017cb';
+import { fetchWeatherForDate } from './js/weather.js?b=7a21c83017cb';
+import { renderLegalFooter } from './js/legal-footer.js?b=7a21c83017cb';
+import { enforceAccess } from './js/access-control.js?b=7a21c83017cb';
+import './js/help-toggle.js?b=7a21c83017cb';
+import './js/help-video.js?b=7a21c83017cb';
 
 if (!(await enforceAccess('core'))) {
   throw new Error('access-denied: redirected');

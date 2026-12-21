@@ -114,14 +114,14 @@ if (location.hostname.includes('-dev')) {
 </div>
 
 <script type="module">
-import { renderBottomNav } from './js/app.js?b=ff4f811877fe';
-import { showGpsPrivacyBanner } from './js/gps-privacy-banner.js?b=ff4f811877fe';
+import { renderBottomNav } from './js/app.js?b=7a21c83017cb';
+import { showGpsPrivacyBanner } from './js/gps-privacy-banner.js?b=7a21c83017cb';
 showGpsPrivacyBanner();
-import { getConfig, saveConfig, getMyUserId, setMyUserId } from './js/storage.js?b=ff4f811877fe';
-import { isValidUserId } from './js/userid.js?b=ff4f811877fe';
-import { DEFAULT_CONFIG } from './js/default-config.js?b=ff4f811877fe';
-import { isEmailAuth, logout, loginWithUserId, getCurrentUser, initAuth, setViewAs, getViewAsUserId, clearViewAs } from './js/firebase-auth.js?b=ff4f811877fe';
-import { renderLegalFooter } from './js/legal-footer.js?b=ff4f811877fe';
+import { getConfig, saveConfig, getMyUserId, setMyUserId } from './js/storage.js?b=7a21c83017cb';
+import { isValidUserId } from './js/userid.js?b=7a21c83017cb';
+import { DEFAULT_CONFIG } from './js/default-config.js?b=7a21c83017cb';
+import { isEmailAuth, logout, loginWithUserId, getCurrentUser, initAuth, setViewAs, getViewAsUserId, clearViewAs } from './js/firebase-auth.js?b=7a21c83017cb';
+import { renderLegalFooter } from './js/legal-footer.js?b=7a21c83017cb';
 
 document.getElementById('navHost').innerHTML = renderBottomNav('settings');
 renderLegalFooter();
