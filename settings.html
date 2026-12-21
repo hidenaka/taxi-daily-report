@@ -317,27 +317,27 @@ if (location.hostname.includes('-dev')) {
   <button class="btn" id="saveConfigBtn" style="width:100%;">💾 設定を保存</button>
 </div>
 <script type="module">
-import { renderBottomNav } from './js/app.js?b=7a21c83017cb';
-import { showGpsPrivacyBanner } from './js/gps-privacy-banner.js?b=7a21c83017cb';
-import { getConfig, saveConfig, getDrivesForMonth, getMyUserId, setMyUserId, getUserRoleMap, getMyAggregateAnalysisFlag, setMyAggregateAnalysisFlag, getMyConsecutiveShiftsCount } from './js/storage.js?b=7a21c83017cb';
-import { ACCESS_LEVELS, getAccessLevel, getNextThreshold } from './js/aggregate-access.js?b=7a21c83017cb';
-import { buildReferralUrl } from './js/admin-companies.js?b=7a21c83017cb';
-import { getMyCompanyId } from './js/storage.js?b=7a21c83017cb';
-import { renderQrSvg, downloadQrPng } from './js/qr-code.js?b=7a21c83017cb';
-import { isValidUserId } from './js/userid.js?b=7a21c83017cb';
-import { DEFAULT_CONFIG } from './js/default-config.js?b=7a21c83017cb';
-import { calcTotalPay } from './js/payroll.js?b=7a21c83017cb';
-import { isEmailAuth, logout, loginWithUserId, getCurrentUser, requireLogin, waitForAuth, setViewAs, getViewAsUserId, clearViewAs } from './js/firebase-auth.js?b=7a21c83017cb';
-import { resolveAuthBadge } from './js/auth-state.js?b=7a21c83017cb';
-import { renderLegalFooter } from './js/legal-footer.js?b=7a21c83017cb';
-import './js/help-toggle.js?b=7a21c83017cb';
+import { renderBottomNav } from './js/app.js?b=14a8a4de9ed4';
+import { showGpsPrivacyBanner } from './js/gps-privacy-banner.js?b=14a8a4de9ed4';
+import { getConfig, saveConfig, getDrivesForMonth, getMyUserId, setMyUserId, getUserRoleMap, getMyAggregateAnalysisFlag, setMyAggregateAnalysisFlag, getMyConsecutiveShiftsCount } from './js/storage.js?b=14a8a4de9ed4';
+import { ACCESS_LEVELS, getAccessLevel, getNextThreshold } from './js/aggregate-access.js?b=14a8a4de9ed4';
+import { buildReferralUrl } from './js/admin-companies.js?b=14a8a4de9ed4';
+import { getMyCompanyId } from './js/storage.js?b=14a8a4de9ed4';
+import { renderQrSvg, downloadQrPng } from './js/qr-code.js?b=14a8a4de9ed4';
+import { isValidUserId } from './js/userid.js?b=14a8a4de9ed4';
+import { DEFAULT_CONFIG } from './js/default-config.js?b=14a8a4de9ed4';
+import { calcTotalPay } from './js/payroll.js?b=14a8a4de9ed4';
+import { isEmailAuth, logout, loginWithUserId, getCurrentUser, requireLogin, waitForAuth, setViewAs, getViewAsUserId, clearViewAs } from './js/firebase-auth.js?b=14a8a4de9ed4';
+import { resolveAuthBadge } from './js/auth-state.js?b=14a8a4de9ed4';
+import { renderLegalFooter } from './js/legal-footer.js?b=14a8a4de9ed4';
+import './js/help-toggle.js?b=14a8a4de9ed4';
 import {
   getSubscription,
   cancelSubscription,
   requiresOnboarding,
   isCanceledOrUnpaid,
   formatStatus,
-} from './js/subscription-state.js?b=7a21c83017cb';
+} from './js/subscription-state.js?b=14a8a4de9ed4';
 
 if (!(await requireLogin())) throw new Error('Login required');
 document.body.style.visibility = 'visible';

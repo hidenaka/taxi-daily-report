@@ -40,10 +40,10 @@ if ('serviceWorker' in navigator) {
   <a href="index.html" style="display:block;text-align:center;text-decoration:none;color:var(--primary);font-size:13px;">あとで（ホームへ進む）</a>
 </main>
 <script type="module">
-import { renderLegalFooter } from './js/legal-footer.js?b=7a21c83017cb';
-import { getSubscription, formatStatus, isPaying } from './js/subscription-state.js?b=7a21c83017cb';
-import { clearSubCache } from './js/sub-cache.js?b=7a21c83017cb';
-import { requireLogin } from './js/firebase-auth.js?b=7a21c83017cb';
+import { renderLegalFooter } from './js/legal-footer.js?b=14a8a4de9ed4';
+import { getSubscription, formatStatus, isPaying } from './js/subscription-state.js?b=14a8a4de9ed4';
+import { clearSubCache } from './js/sub-cache.js?b=14a8a4de9ed4';
+import { requireLogin } from './js/firebase-auth.js?b=14a8a4de9ed4';
 
 if (!(await requireLogin())) throw new Error('Login required');
 document.body.style.visibility = 'visible';
