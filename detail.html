@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cabis ｜ 詳細</title>
+<script async src="./js/startup.js?b=49412cf35d55"></script>
 <link rel="stylesheet" href="css/style.css">
 <style>
 .kpi-row { display: flex; gap: 8px; }
@@ -52,6 +53,10 @@
 <style>body{visibility:hidden;pointer-events:none;}</style>
 </head>
 <body>
+<div id="cabisStartup" role="status" style="visibility:visible;pointer-events:auto;padding:24px;text-align:center">
+  <span>読み込み中…</span>
+  <button type="button" style="min-height:44px;padding:0 18px" onclick="location.reload()">再読み込み</button>
+</div>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js'));
@@ -95,13 +100,13 @@ if (location.hostname.includes('-dev')) {
 </main>
 <div id="navHost"></div>
 <script type="module">
-import { renderBottomNav, formatYen, formatDate } from './js/app.js?b=14a8a4de9ed4';
-import { getDrive, listFiles, saveDriveSafe, deleteDrive } from './js/storage.js?b=14a8a4de9ed4';
-import { calcDailySales } from './js/payroll.js?b=14a8a4de9ed4';
-import { calcTimeBreakdown, hourlyActivity, calcPeriodBreakdown, calcZoneBreakdown, getShiftZones, PERIOD_LABELS, formatMin, timeToMinutes, isSummaryOnly } from './js/chart-helpers.js?b=14a8a4de9ed4';
-import { weatherEmoji } from './js/weather.js?b=14a8a4de9ed4';
-import { renderLegalFooter } from './js/legal-footer.js?b=14a8a4de9ed4';
-import { enforceAccess } from './js/access-control.js?b=14a8a4de9ed4';
+import { renderBottomNav, formatYen, formatDate } from './js/app.js?b=49412cf35d55';
+import { getDrive, listFiles, saveDriveSafe, deleteDrive } from './js/storage.js?b=49412cf35d55';
+import { calcDailySales } from './js/payroll.js?b=49412cf35d55';
+import { calcTimeBreakdown, hourlyActivity, calcPeriodBreakdown, calcZoneBreakdown, getShiftZones, PERIOD_LABELS, formatMin, timeToMinutes, isSummaryOnly } from './js/chart-helpers.js?b=49412cf35d55';
+import { weatherEmoji } from './js/weather.js?b=49412cf35d55';
+import { renderLegalFooter } from './js/legal-footer.js?b=49412cf35d55';
+import { enforceAccess } from './js/access-control.js?b=49412cf35d55';
 
 if (!(await enforceAccess('core'))) {
   throw new Error('access-denied: redirected');

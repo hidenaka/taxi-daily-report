@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Cabis ｜ IC判定</title>
+<script async src="../js/startup.js?b=49412cf35d55"></script>
   <link rel="stylesheet" href="css/style.css">
   <link rel="icon" type="image/png" sizes="180x180" href="icon-180.png">
   <link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">
@@ -19,8 +20,12 @@
 <style>body{visibility:hidden;pointer-events:none;}</style>
 </head>
 <body>
+<div id="cabisStartup" role="status" style="visibility:visible;pointer-events:auto;padding:24px;text-align:center">
+  <span>読み込み中…</span>
+  <button type="button" style="min-height:44px;padding:0 18px" onclick="location.reload()">再読み込み</button>
+</div>
   <script type="module">
-    import { enforceAccess } from '../js/access-control.js?b=14a8a4de9ed4';
+    import { enforceAccess } from '../js/access-control.js?b=49412cf35d55';
     if (!(await enforceAccess('core', { redirect: '../subscribe.html' }))) {
       throw new Error('access-denied: redirected');
     }
@@ -33,7 +38,7 @@
     <a href="arrivals.html" class="app-tab">✈ 空港ツール</a>
     <a href="stands.html" id="tab-stands" class="app-tab" style="display:none">📍 乗り場</a>
   </nav>
-  <script type="module" src="js/stands-tab.js?b=14a8a4de9ed4"></script>
+  <script type="module" src="js/stands-tab.js?b=49412cf35d55"></script>
   <main class="app">
     <div style="padding:6px 12px 0;">
       <button class="help-video-btn" data-help-video="ic-route" type="button">▶ 使い方（15秒）</button>
@@ -160,8 +165,8 @@
   </script>
   <div id="navHost"></div>
   <script type="module">
-    import { renderBottomNav } from '../js/app.js?b=14a8a4de9ed4';
-    import '../js/help-video.js?b=14a8a4de9ed4';
+    import { renderBottomNav } from '../js/app.js?b=49412cf35d55';
+    import '../js/help-video.js?b=49412cf35d55';
     document.getElementById('navHost').innerHTML = renderBottomNav('tools', '../');
   </script>
 </body>
