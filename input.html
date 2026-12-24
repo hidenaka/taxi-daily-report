@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>入力 — タクシー日報分析</title>
-<script async src="./js/startup.js?b=49412cf35d55"></script>
+<script async src="./js/startup.js?b=020a242d2e97"></script>
 <link rel="stylesheet" href="css/style.css">
 <style>
 /* キャンセルだが補填あり(金額入り)の行 — 売上に入るので取り消し表現を弱める */
@@ -162,13 +162,13 @@ if (location.hostname.includes('-dev')) {
 </main>
 <div id="navHost"></div>
 <script type="module">
-import { renderBottomNav, todayIso } from './js/app.js?b=49412cf35d55';
-import { getConfig, getDrive, saveDriveSafe } from './js/storage.js?b=49412cf35d55';
-import { fetchWeatherForDate } from './js/weather.js?b=49412cf35d55';
-import { renderLegalFooter } from './js/legal-footer.js?b=49412cf35d55';
-import { enforceAccess } from './js/access-control.js?b=49412cf35d55';
-import './js/help-toggle.js?b=49412cf35d55';
-import './js/help-video.js?b=49412cf35d55';
+import { renderBottomNav, todayIso } from './js/app.js?b=020a242d2e97';
+import { getConfig, getDrive, saveDriveSafe } from './js/storage.js?b=020a242d2e97';
+import { fetchWeatherForDate } from './js/weather.js?b=020a242d2e97';
+import { renderLegalFooter } from './js/legal-footer.js?b=020a242d2e97';
+import { enforceAccess } from './js/access-control.js?b=020a242d2e97';
+import './js/help-toggle.js?b=020a242d2e97';
+import './js/help-video.js?b=020a242d2e97';
 
 if (!(await enforceAccess('core'))) {
   throw new Error('access-denied: redirected');
