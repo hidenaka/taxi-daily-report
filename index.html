@@ -5,7 +5,7 @@
 <!-- 拡大禁止(maximum-scale=1)は外す: 文字が小さいときに指で拡大できるようにするため -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cabis（キャビス）｜ タクシー乗務員のための業務支援アプリ</title>
-<script async src="./js/startup.js?b=a5222bc7e48f"></script>
+<script async src="./js/startup.js?b=2dcd31c32942"></script>
 <!-- コールドスタート高速化: Firebase SDK/バックエンドへの接続とダウンロードを HTML パース時点から先行させる。
      従来はローカル JS を firebase-init.js まで5階層たどった後に初めて gstatic CDN の巨大な
      firestore.js を取りに行くウォーターフォールになっており、ホーム初回表示が待たされていた。 -->
@@ -204,22 +204,22 @@ if (location.hostname.includes('-dev')) {
 <button class="fab" onclick="location.href='input.html'" style="display:none;">＋</button>
 <div id="navHost"></div>
 <script type="module">
-import { renderBottomNav, formatYen, formatDate, currentBillingPeriod, formatBillingPeriod, shiftBillingPeriod, getBillingPeriodRange, todayIso, toLocalIso } from './js/app.js?b=a5222bc7e48f';
-import { getConfig, getDrivesForMonth, flushPendingQueue, saveConfig } from './js/storage.js?b=a5222bc7e48f';
-import { DEFAULT_CONFIG } from './js/default-config.js?b=a5222bc7e48f';
-import { calcTotalPay, calcDailySales, isApproxSales, calcMonthlySales, findTierIdx, findNextHigherRateTier, findNextLowerRateTier, requiredUniformSales, predictMonthly, simulateMonthlySplit, tierBasisDrives, tierBasisSalesExcl } from './js/payroll.js?b=a5222bc7e48f';
-import { METRIC_CATALOG, METRIC_GROUPS, resolveMetrics } from './js/home-metrics.js?b=a5222bc7e48f';
-import { isHoliday } from './js/jp-holidays.js?b=a5222bc7e48f';
-import { calcTimeBreakdown, formatMin, isSummaryOnly, calcPeriodBreakdown, calcZoneBreakdown, getShiftZones, PERIOD_LABELS, dowOf, DOW_LABELS } from './js/chart-helpers.js?b=a5222bc7e48f';
-import { renderLegalFooter } from './js/legal-footer.js?b=a5222bc7e48f';
-import { getSubscription, requiresOnboarding, isCanceledOrUnpaid, formatStatus } from './js/subscription-state.js?b=a5222bc7e48f';
-import { isBillingFrozen } from './js/access-control.js?b=a5222bc7e48f';
-import { requireLogin, getUserId } from './js/firebase-auth.js?b=a5222bc7e48f';
-import { getPlannedVehicle, isValidVehicle, pruneOrphanVehicles, countMonthlyShifts, isRosterDayOff } from './js/planned-shifts.js?b=a5222bc7e48f';
-import { checkInviteAndWarn, fetchCompanyExists, loadInviteSlug, loadReferrer, buildSignupRedirectUrl } from './js/invite-url.js?b=a5222bc7e48f';
-import { shouldShowFirstRunCard, shouldMarkHasDrive } from './js/first-run.js?b=a5222bc7e48f';
-import './js/help-video.js?b=a5222bc7e48f';
-import { showLoadError } from './js/load-error-banner.js?b=a5222bc7e48f';
+import { renderBottomNav, formatYen, formatDate, currentBillingPeriod, formatBillingPeriod, shiftBillingPeriod, getBillingPeriodRange, todayIso, toLocalIso } from './js/app.js?b=2dcd31c32942';
+import { getConfig, getDrivesForMonth, flushPendingQueue, saveConfig } from './js/storage.js?b=2dcd31c32942';
+import { DEFAULT_CONFIG } from './js/default-config.js?b=2dcd31c32942';
+import { calcTotalPay, calcDailySales, isApproxSales, calcMonthlySales, findTierIdx, findNextHigherRateTier, findNextLowerRateTier, requiredUniformSales, predictMonthly, simulateMonthlySplit, tierBasisDrives, tierBasisSalesExcl } from './js/payroll.js?b=2dcd31c32942';
+import { METRIC_CATALOG, METRIC_GROUPS, resolveMetrics } from './js/home-metrics.js?b=2dcd31c32942';
+import { isHoliday } from './js/jp-holidays.js?b=2dcd31c32942';
+import { calcTimeBreakdown, formatMin, isSummaryOnly, calcPeriodBreakdown, calcZoneBreakdown, getShiftZones, PERIOD_LABELS, dowOf, DOW_LABELS } from './js/chart-helpers.js?b=2dcd31c32942';
+import { renderLegalFooter } from './js/legal-footer.js?b=2dcd31c32942';
+import { getSubscription, requiresOnboarding, isCanceledOrUnpaid, formatStatus } from './js/subscription-state.js?b=2dcd31c32942';
+import { isBillingFrozen } from './js/access-control.js?b=2dcd31c32942';
+import { requireLogin, getUserId } from './js/firebase-auth.js?b=2dcd31c32942';
+import { getPlannedVehicle, isValidVehicle, pruneOrphanVehicles, countMonthlyShifts, isRosterDayOff } from './js/planned-shifts.js?b=2dcd31c32942';
+import { checkInviteAndWarn, fetchCompanyExists, loadInviteSlug, loadReferrer, buildSignupRedirectUrl } from './js/invite-url.js?b=2dcd31c32942';
+import { shouldShowFirstRunCard, shouldMarkHasDrive } from './js/first-run.js?b=2dcd31c32942';
+import './js/help-video.js?b=2dcd31c32942';
+import { showLoadError } from './js/load-error-banner.js?b=2dcd31c32942';
 
 // 招待URLから来た場合は、未ログインなら登録画面を開く。通常起動はログイン画面。
 const urlParams = new URLSearchParams(location.search);
@@ -1593,7 +1593,7 @@ load().catch(error => {
 }).finally(() => clearTimeout(homeLoadTimer));
 </script>
 <script type="module">
-import { isCoachEnabled } from './js/coach/coach-flag.js?b=a5222bc7e48f';
+import { isCoachEnabled } from './js/coach/coach-flag.js?b=2dcd31c32942';
 const _ce = document.getElementById('coachEntryCard');
 if (_ce && isCoachEnabled()) _ce.style.display = '';
 </script>

@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cabis ｜ データ移行</title>
-<script async src="./js/startup.js?b=a5222bc7e48f"></script>
+<script async src="./js/startup.js?b=2dcd31c32942"></script>
 <link rel="stylesheet" href="css/style.css">
 <style>body{visibility:hidden}</style>
 </head>
@@ -58,8 +58,8 @@ if (location.hostname.includes('-dev')) {
 </main>
 
 <script type="module">
-import { requireLogin } from './js/firebase-auth.js?b=a5222bc7e48f';
-import { db } from './js/firebase-init.js?b=a5222bc7e48f';
+import { requireLogin } from './js/firebase-auth.js?b=2dcd31c32942';
+import { db } from './js/firebase-init.js?b=2dcd31c32942';
 import { doc, setDoc, writeBatch, getFirestore } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
 
 if (!(await requireLogin())) throw new Error('Login required');
