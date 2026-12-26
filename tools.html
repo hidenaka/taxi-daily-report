@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cabis ｜ ツール</title>
-<script async src="./js/startup.js?b=020a242d2e97"></script>
+<script async src="./js/startup.js?b=a5222bc7e48f"></script>
 <link rel="stylesheet" href="css/style.css">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -76,9 +76,9 @@ if (location.hostname.includes('-dev')) {
 </main>
 <div id="navHost"></div>
 <script type="module">
-import { renderBottomNav } from './js/app.js?b=020a242d2e97';
-import { renderLegalFooter } from './js/legal-footer.js?b=020a242d2e97';
-import { enforceAccess } from './js/access-control.js?b=020a242d2e97';
+import { renderBottomNav } from './js/app.js?b=a5222bc7e48f';
+import { renderLegalFooter } from './js/legal-footer.js?b=a5222bc7e48f';
+import { enforceAccess } from './js/access-control.js?b=a5222bc7e48f';
 
 if (!(await enforceAccess('core'))) {
   throw new Error('access-denied: redirected');
@@ -88,7 +88,7 @@ document.getElementById('navHost').innerHTML = renderBottomNav('tools');
 renderLegalFooter();
 </script>
   <script type="module">
-    import { loadCompanyProfile } from './js/firebase-storage.js?b=020a242d2e97';
+    import { loadCompanyProfile } from './js/firebase-storage.js?b=a5222bc7e48f';
     try {
       const c = await loadCompanyProfile();
       if (c && c.standsMapEnabled === true) {
@@ -98,7 +98,7 @@ renderLegalFooter();
     } catch (e) { /* 未ログイン等は出さないままで良い */ }
   </script>
   <script type="module">
-import { isCoachEnabled } from './js/coach/coach-flag.js?b=020a242d2e97';
+import { isCoachEnabled } from './js/coach/coach-flag.js?b=a5222bc7e48f';
 const _ct = document.getElementById('coachToolCard');
 if (_ct && isCoachEnabled()) _ct.style.display = '';
   </script>
