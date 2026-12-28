@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cabis ｜ 設定</title>
-<script async src="./js/startup.js?b=6365c9ec4f2a"></script>
+<script async src="./js/startup.js?b=a53cc704a6f9"></script>
 <link rel="stylesheet" href="css/style.css">
 <style>body{visibility:hidden}</style>
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
@@ -322,27 +322,27 @@ if (location.hostname.includes('-dev')) {
   <button class="btn" id="saveConfigBtn" style="width:100%;">💾 設定を保存</button>
 </div>
 <script type="module">
-import { renderBottomNav } from './js/app.js?b=6365c9ec4f2a';
-import { showGpsPrivacyBanner } from './js/gps-privacy-banner.js?b=6365c9ec4f2a';
-import { getConfig, saveConfig, getDrivesForMonth, getMyUserId, setMyUserId, getUserRoleMap, getMyAggregateAnalysisFlag, setMyAggregateAnalysisFlag, getMyConsecutiveShiftsCount } from './js/storage.js?b=6365c9ec4f2a';
-import { ACCESS_LEVELS, getAccessLevel, getNextThreshold } from './js/aggregate-access.js?b=6365c9ec4f2a';
-import { buildReferralUrl } from './js/admin-companies.js?b=6365c9ec4f2a';
-import { getMyCompanyId } from './js/storage.js?b=6365c9ec4f2a';
-import { renderQrSvg, downloadQrPng } from './js/qr-code.js?b=6365c9ec4f2a';
-import { isValidUserId } from './js/userid.js?b=6365c9ec4f2a';
-import { DEFAULT_CONFIG } from './js/default-config.js?b=6365c9ec4f2a';
-import { calcTotalPay } from './js/payroll.js?b=6365c9ec4f2a';
-import { isEmailAuth, logout, loginWithUserId, getCurrentUser, requireLogin, waitForAuth, setViewAs, getViewAsUserId, clearViewAs } from './js/firebase-auth.js?b=6365c9ec4f2a';
-import { resolveAuthBadge } from './js/auth-state.js?b=6365c9ec4f2a';
-import { renderLegalFooter } from './js/legal-footer.js?b=6365c9ec4f2a';
-import './js/help-toggle.js?b=6365c9ec4f2a';
+import { renderBottomNav } from './js/app.js?b=a53cc704a6f9';
+import { showGpsPrivacyBanner } from './js/gps-privacy-banner.js?b=a53cc704a6f9';
+import { getConfig, saveConfig, getDrivesForMonth, getMyUserId, setMyUserId, getUserRoleMap, getMyAggregateAnalysisFlag, setMyAggregateAnalysisFlag, getMyConsecutiveShiftsCount } from './js/storage.js?b=a53cc704a6f9';
+import { ACCESS_LEVELS, getAccessLevel, getNextThreshold } from './js/aggregate-access.js?b=a53cc704a6f9';
+import { buildReferralUrl } from './js/admin-companies.js?b=a53cc704a6f9';
+import { getMyCompanyId } from './js/storage.js?b=a53cc704a6f9';
+import { renderQrSvg, downloadQrPng } from './js/qr-code.js?b=a53cc704a6f9';
+import { isValidUserId } from './js/userid.js?b=a53cc704a6f9';
+import { DEFAULT_CONFIG } from './js/default-config.js?b=a53cc704a6f9';
+import { calcTotalPay } from './js/payroll.js?b=a53cc704a6f9';
+import { isEmailAuth, logout, loginWithUserId, getCurrentUser, requireLogin, waitForAuth, setViewAs, getViewAsUserId, clearViewAs } from './js/firebase-auth.js?b=a53cc704a6f9';
+import { resolveAuthBadge } from './js/auth-state.js?b=a53cc704a6f9';
+import { renderLegalFooter } from './js/legal-footer.js?b=a53cc704a6f9';
+import './js/help-toggle.js?b=a53cc704a6f9';
 import {
   getSubscription,
   cancelSubscription,
   requiresOnboarding,
   isCanceledOrUnpaid,
   formatStatus,
-} from './js/subscription-state.js?b=6365c9ec4f2a';
+} from './js/subscription-state.js?b=a53cc704a6f9';
 
 if (!(await requireLogin())) throw new Error('Login required');
 document.body.style.visibility = 'visible';
