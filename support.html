@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cabis ｜ 営業サポート</title>
-<script async src="./js/startup.js?b=1327cf45077b"></script>
+<script async src="./js/startup.js?b=8aa8f29c6b60"></script>
 <link rel="stylesheet" href="css/style.css">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -199,27 +199,27 @@ if (location.hostname.includes('-dev')) {
 </main>
 <div id="navHost"></div>
 <script type="module">
-import { renderBottomNav, formatYen, formatDateY, currentBillingPeriod, formatBillingPeriod, shiftBillingPeriod, toLocalIso } from './js/app.js?b=1327cf45077b';
-import { showGpsPrivacyBanner } from './js/gps-privacy-banner.js?b=1327cf45077b';
-import { isHoliday } from './js/jp-holidays.js?b=1327cf45077b';
+import { renderBottomNav, formatYen, formatDateY, currentBillingPeriod, formatBillingPeriod, shiftBillingPeriod, toLocalIso } from './js/app.js?b=8aa8f29c6b60';
+import { showGpsPrivacyBanner } from './js/gps-privacy-banner.js?b=8aa8f29c6b60';
+import { isHoliday } from './js/jp-holidays.js?b=8aa8f29c6b60';
 showGpsPrivacyBanner();
-import { getDrivesForMonth, getDrivesForMonthCached, getAllDrives, getAllUsersDrivesForMonth, getAllUsersDrivesForMonthCached, listActiveUserIds, listActiveUserIdsCached, getMyUserId, getUserRoleMap, getUserRoleMapCached, getDrive, getConfig, getConfigCached, getMyAggregateAnalysisFlag, getMyConsecutiveShiftsCount } from './js/storage.js?b=1327cf45077b';
-import { ACCESS_LEVELS, getAccessLevel, getAccessLimits, getNextThreshold } from './js/aggregate-access.js?b=1327cf45077b';
+import { getDrivesForMonth, getDrivesForMonthCached, getAllDrives, getAllUsersDrivesForMonth, getAllUsersDrivesForMonthCached, listActiveUserIds, listActiveUserIdsCached, getMyUserId, getUserRoleMap, getUserRoleMapCached, getDrive, getConfig, getConfigCached, getMyAggregateAnalysisFlag, getMyConsecutiveShiftsCount } from './js/storage.js?b=8aa8f29c6b60';
+import { ACCESS_LEVELS, getAccessLevel, getAccessLimits, getNextThreshold } from './js/aggregate-access.js?b=8aa8f29c6b60';
 import {
   ensureActiveVehicleType,
   getActiveVehicleType,
   filterDrivesByVehicle,
   renderTodayVehicleToggle,
-} from './js/vehicle-filter.js?b=1327cf45077b';
-import { hourlyDowEfficiency, peerMedianHourlyDow, dropoffAreaAnalysis, boardAreaStats, pickupAreaStats, dropoffHistoryAtArea, boardHistoryAtArea, buildNeighborMap, highValueAreas, highValueAreasByZone, boardHistoryAtAreaByZone, calcPaceAtElapsed, getPeriodKey, PERIOD_LABELS, DOW_LABELS, formatMin, dowOf, ZONE_PRESETS, getZoneAt, getZoneForElapsed, OFFICE_AREA, hourlyDowDailyValues, classifyEarning, stabilityTier, heatmapLegendHtml, heatmapFromCells } from './js/chart-helpers.js?b=1327cf45077b';
-import { auth, db } from './js/firebase-init.js?b=1327cf45077b';
-import { resolveWorkerBase, refreshPool, listMyGroups } from './js/group-client.js?b=1327cf45077b';
-import { chooseInitialRecArea, filterRecAreaCandidates } from './js/rec-area.js?b=1327cf45077b';
-import { areasNearPoint, pickupSpotsNear } from './js/area-geo.js?b=1327cf45077b';
-import { renderLegalFooter } from './js/legal-footer.js?b=1327cf45077b';
-import { enforceAccess } from './js/access-control.js?b=1327cf45077b';
-import './js/help-toggle.js?b=1327cf45077b';
-import './js/help-video.js?b=1327cf45077b'; // ▶使い方動画のインライン展開プレイヤー
+} from './js/vehicle-filter.js?b=8aa8f29c6b60';
+import { hourlyDowEfficiency, peerMedianHourlyDow, dropoffAreaAnalysis, boardAreaStats, pickupAreaStats, dropoffHistoryAtArea, boardHistoryAtArea, buildNeighborMap, highValueAreas, highValueAreasByZone, boardHistoryAtAreaByZone, calcPaceAtElapsed, getPeriodKey, PERIOD_LABELS, DOW_LABELS, formatMin, dowOf, ZONE_PRESETS, getZoneAt, getZoneForElapsed, OFFICE_AREA, hourlyDowDailyValues, classifyEarning, stabilityTier, heatmapLegendHtml, heatmapFromCells } from './js/chart-helpers.js?b=8aa8f29c6b60';
+import { auth, db } from './js/firebase-init.js?b=8aa8f29c6b60';
+import { resolveWorkerBase, refreshPool, listMyGroups } from './js/group-client.js?b=8aa8f29c6b60';
+import { chooseInitialRecArea, filterRecAreaCandidates } from './js/rec-area.js?b=8aa8f29c6b60';
+import { areasNearPoint, pickupSpotsNear } from './js/area-geo.js?b=8aa8f29c6b60';
+import { renderLegalFooter } from './js/legal-footer.js?b=8aa8f29c6b60';
+import { enforceAccess } from './js/access-control.js?b=8aa8f29c6b60';
+import './js/help-toggle.js?b=8aa8f29c6b60';
+import './js/help-video.js?b=8aa8f29c6b60'; // ▶使い方動画のインライン展開プレイヤー
 
 const REC_AREA_LS_KEY = 'cabis_rec_area_last';
 const REC_AREA_FALLBACK = '千代田区丸の内';

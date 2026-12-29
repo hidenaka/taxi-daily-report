@@ -185,13 +185,13 @@ if (location.hostname.includes('-dev') || location.pathname.includes('/-taxi-dai
   </div>
 </main>
 <script type="module">
-import { renderLegalFooter } from './js/legal-footer.js?b=1327cf45077b';
-import { initAuth, loginWithUserId, signUp } from './js/firebase-auth.js?b=1327cf45077b';
-import { getPostLoginPath } from './js/login-routing.js?b=1327cf45077b';
-import { loadInviteSlug, validateInviteSlug, fetchCompanyExists, checkInviteAndWarn } from './js/invite-url.js?b=1327cf45077b';
-import { generateSlug } from './js/slug-gen.js?b=1327cf45077b';
-import { validateSignupFields, buildNotifyPayload, postSignupNotify } from './js/signup-notify.js?b=1327cf45077b';
-import { billingApiBase } from './js/subscription-state.js?b=1327cf45077b';
+import { renderLegalFooter } from './js/legal-footer.js?b=8aa8f29c6b60';
+import { initAuth, loginWithUserId, signUp } from './js/firebase-auth.js?b=8aa8f29c6b60';
+import { getPostLoginPath } from './js/login-routing.js?b=8aa8f29c6b60';
+import { loadInviteSlug, validateInviteSlug, fetchCompanyExists, checkInviteAndWarn } from './js/invite-url.js?b=8aa8f29c6b60';
+import { generateSlug } from './js/slug-gen.js?b=8aa8f29c6b60';
+import { validateSignupFields, buildNotifyPayload, postSignupNotify } from './js/signup-notify.js?b=8aa8f29c6b60';
+import { billingApiBase } from './js/subscription-state.js?b=8aa8f29c6b60';
 renderLegalFooter();
 
 // 招待URL `?company=<slug>` を捕捉・検証（完全招待制・decisions 6）。
