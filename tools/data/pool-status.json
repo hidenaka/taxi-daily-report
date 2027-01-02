@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-03T02:21:41+09:00",
+  "generatedAt": "2027-01-03T02:27:50+09:00",
   "total": {
-    "occ": 26,
+    "occ": 40,
     "level": "空き"
   },
   "activity": {
@@ -38,11 +38,11 @@
     "stall3": {
       "label": "第3乗り場",
       "terminal": "T2",
-      "occ": 0,
+      "occ": 14,
       "recent1hDep": 3,
-      "waitMin": 0,
+      "waitMin": null,
       "trend": "flat",
-      "fillRate": 0,
+      "fillRate": 0.1892,
       "rankHint": "most-active",
       "fillMethod": "lantern"
     },
@@ -80,5 +80,5 @@
   },
   "sourceStale": false,
   "countSource": "lantern",
-  "cameraLiveAt": "2027-01-03T02:21:54+09:00"
+  "cameraLiveAt": "2027-01-03T02:27:52+09:00"
 }
