@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Cabis ｜ 到着便</title>
-<script async src="../js/startup.js?b=09238cd3ad43"></script>
+<script async src="../js/startup.js?b=63ec38dac359"></script>
   <link rel="icon" type="image/png" sizes="180x180" href="./icon-180.png">
   <link rel="manifest" href="../manifest.webmanifest">
   <link rel="apple-touch-icon" href="./icon-180.png">
@@ -388,14 +388,19 @@
     .sf-cphoto { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 8px; background: #111; display: block; margin-bottom: 6px; cursor: zoom-in; }
     /* スマホでは乗り場の全景を元の縦横比のまま表示する。 */
     @media (max-width: 599px), (max-height: 500px) and (pointer: coarse) {
-      .sf-grid, .sf-lanes { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
-      .sf-lane { flex-direction: column; margin-bottom: 0; }
-      .sf-lbody { flex: auto; }
-      .sf-lphoto, .sf-cphoto { width: 100%; aspect-ratio: 1024 / 574; }
+      .sf-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .sf-lphoto, .sf-cphoto { aspect-ratio: 1024 / 574; }
+      .sf-lane { display: grid; grid-template-columns: 39% minmax(0, 1fr); gap: 0 8px; }
+      .sf-lbody { display: contents; }
+      .sf-lphoto { width: 100%; grid-row: 1 / 4; align-self: center; }
+      .sf-lbody > :is(.sf-lhead, .sf-ch, .sf-chart, .sf-empty) { grid-column: 2; }
+      .sf-lbody > :not(.sf-lhead, .sf-ch, .sf-chart, .sf-empty) { grid-column: 1 / -1; }
+      .sf-lane .sf-arr { white-space: normal; }
       .sf-ph img { object-fit: contain; }
+      .sf-card .sf-badge { top: -5px; }
     }
     @media (min-width: 600px) and (max-height: 500px) and (pointer: coarse) {
-      .sf-grid, .sf-lanes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .sf-lanes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
     }
     .sf-card .sf-nums { margin: 4px 0 0; justify-content: space-between; }
     .sf-card .sf-nums div { align-items: flex-start; }
@@ -486,7 +491,7 @@
   <button type="button" style="min-height:44px;padding:0 18px" onclick="location.reload()">再読み込み</button>
 </div>
   <script type="module">
-    import { enforceAccess } from '../js/access-control.js?b=09238cd3ad43';
+    import { enforceAccess } from '../js/access-control.js?b=63ec38dac359';
     if (!(await enforceAccess('core', { redirect: '../subscribe.html' }))) {
       throw new Error('access-denied: redirected');
     }
@@ -498,7 +503,7 @@
     <a href="arrivals.html" class="app-tab active" aria-current="page">✈ 空港ツール</a>
     <a href="stands.html" id="tab-stands" class="app-tab" style="display:none">📍 乗り場</a>
   </nav>
-  <script type="module" src="js/stands-tab.js?b=09238cd3ad43"></script>
+  <script type="module" src="js/stands-tab.js?b=63ec38dac359"></script>
 
   <div class="terminal-tabs">
     <!-- T1/T2 の個別タブは非表示（合計のみ表示）。T3(国際)は実績・予測の仕組みが整ったら表示する -->
@@ -623,9 +628,9 @@
   <script type="module" src="./js/arrivals-app.js?v=20260507b"></script>
   <div id="navHost"></div>
   <script type="module">
-    import { renderBottomNav } from '../js/app.js?b=09238cd3ad43';
-    import { showGpsPrivacyBanner } from '../js/gps-privacy-banner.js?b=09238cd3ad43';
-    import '../js/help-video.js?b=09238cd3ad43';
+    import { renderBottomNav } from '../js/app.js?b=63ec38dac359';
+    import { showGpsPrivacyBanner } from '../js/gps-privacy-banner.js?b=63ec38dac359';
+    import '../js/help-video.js?b=63ec38dac359';
     document.getElementById('navHost').innerHTML = renderBottomNav('tools', '../');
     showGpsPrivacyBanner();
   </script>
