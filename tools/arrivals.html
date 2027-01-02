@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Cabis ｜ 到着便</title>
-<script async src="../js/startup.js?b=63ec38dac359"></script>
+<script async src="../js/startup.js?b=e18271eaab4c"></script>
   <link rel="icon" type="image/png" sizes="180x180" href="./icon-180.png">
   <link rel="manifest" href="../manifest.webmanifest">
   <link rel="apple-touch-icon" href="./icon-180.png">
@@ -406,6 +406,16 @@
     .sf-card .sf-nums div { align-items: flex-start; }
     .sf-mini { color: var(--sub); font-size: 11px; margin-top: 4px; border-top: 1px solid #2a2a30; padding-top: 5px; }
     .sf-mini b { color: var(--fg); }
+    /* タッチ端末のカードは全景。横向きのiPadは台数を写真の横に置き、2段を見渡せる高さにする。 */
+    @media (any-pointer: coarse) {
+      .sf-cphoto { aspect-ratio: 1024 / 574; }
+      .sf-cphoto img { object-fit: contain; }
+      .sf-card .sf-badge { top: -5px; }
+    }
+    @media (any-pointer: coarse) and (orientation: landscape) and (min-width: 960px) and (min-height: 501px) {
+      .sf-card { display: grid; grid-template-columns: minmax(0, 1fr) 155px; column-gap: 12px; align-content: center; }
+      .sf-cphoto { grid-row: 1 / 4; align-self: center; margin-bottom: 0; }
+    }
     .sf-detail { grid-column: 1 / -1; background: #10182a; border-radius: 10px; padding: 8px 10px; font-size: 12px; }
     .sf-day { background: #16161c; border-radius: 12px; padding: 10px; margin: 4px 0 8px; }
     .sf-dh { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 4px; gap: 6px; }
@@ -491,7 +501,7 @@
   <button type="button" style="min-height:44px;padding:0 18px" onclick="location.reload()">再読み込み</button>
 </div>
   <script type="module">
-    import { enforceAccess } from '../js/access-control.js?b=63ec38dac359';
+    import { enforceAccess } from '../js/access-control.js?b=e18271eaab4c';
     if (!(await enforceAccess('core', { redirect: '../subscribe.html' }))) {
       throw new Error('access-denied: redirected');
     }
@@ -503,7 +513,7 @@
     <a href="arrivals.html" class="app-tab active" aria-current="page">✈ 空港ツール</a>
     <a href="stands.html" id="tab-stands" class="app-tab" style="display:none">📍 乗り場</a>
   </nav>
-  <script type="module" src="js/stands-tab.js?b=63ec38dac359"></script>
+  <script type="module" src="js/stands-tab.js?b=e18271eaab4c"></script>
 
   <div class="terminal-tabs">
     <!-- T1/T2 の個別タブは非表示（合計のみ表示）。T3(国際)は実績・予測の仕組みが整ったら表示する -->
@@ -628,9 +638,9 @@
   <script type="module" src="./js/arrivals-app.js?v=20260507b"></script>
   <div id="navHost"></div>
   <script type="module">
-    import { renderBottomNav } from '../js/app.js?b=63ec38dac359';
-    import { showGpsPrivacyBanner } from '../js/gps-privacy-banner.js?b=63ec38dac359';
-    import '../js/help-video.js?b=63ec38dac359';
+    import { renderBottomNav } from '../js/app.js?b=e18271eaab4c';
+    import { showGpsPrivacyBanner } from '../js/gps-privacy-banner.js?b=e18271eaab4c';
+    import '../js/help-video.js?b=e18271eaab4c';
     document.getElementById('navHost').innerHTML = renderBottomNav('tools', '../');
     showGpsPrivacyBanner();
   </script>
