@@ -6485,7 +6485,7 @@
       "terminal": "T1",
       "isInternational": false,
       "scheduledTime": "21:05",
-      "estimatedTime": "01:24",
+      "estimatedTime": "01:26",
       "actualTime": null,
       "status": "不明",
       "aircraftCode": "359",
@@ -8058,8 +8058,8 @@
       "isInternational": false,
       "scheduledTime": "22:10",
       "estimatedTime": "24:52",
-      "actualTime": null,
-      "status": "不明",
+      "actualTime": "01:15",
+      "status": "到着",
       "aircraftCode": "773",
       "seatCount": 525,
       "loadFactor": 0.75,
@@ -8077,7 +8077,8 @@
       "taxiClamped": true,
       "wing": "北",
       "poolLane": 3,
-      "overnightActual": false
+      "overnightActual": true,
+      "actualSource": "haneda"
     },
     {
       "flightNumber": "NH4738",
@@ -15444,5 +15445,5 @@
     "totalEstimatedTaxiPax": 1756,
     "wingMatched": 443
   },
-  "overnightUpdatedAt": "2027-01-03T01:15:47+09:00"
+  "overnightUpdatedAt": "2027-01-03T01:30:57+09:00"
 }
