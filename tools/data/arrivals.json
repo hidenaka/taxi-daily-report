@@ -5846,8 +5846,8 @@
       "isInternational": false,
       "scheduledTime": "22:35",
       "estimatedTime": "00:42",
-      "actualTime": null,
-      "status": "不明",
+      "actualTime": "00:50",
+      "status": "到着",
       "aircraftCode": "73H",
       "seatCount": 166,
       "loadFactor": 0.71,
@@ -5865,7 +5865,7 @@
       "taxiClamped": false,
       "wing": "南",
       "poolLane": 1,
-      "overnightActual": false
+      "overnightActual": true
     },
     {
       "flightNumber": "JL658",
@@ -6050,8 +6050,8 @@
       "isInternational": false,
       "scheduledTime": "20:40",
       "estimatedTime": "00:40",
-      "actualTime": null,
-      "status": "不明",
+      "actualTime": "00:49",
+      "status": "到着",
       "aircraftCode": "73H",
       "seatCount": 166,
       "loadFactor": 0.65,
@@ -6069,7 +6069,7 @@
       "taxiClamped": false,
       "wing": "南",
       "poolLane": 1,
-      "overnightActual": false
+      "overnightActual": true
     },
     {
       "flightNumber": "JL688",
@@ -6485,7 +6485,7 @@
       "terminal": "T1",
       "isInternational": false,
       "scheduledTime": "21:05",
-      "estimatedTime": "01:00",
+      "estimatedTime": "01:10",
       "actualTime": null,
       "status": "不明",
       "aircraftCode": "359",
@@ -15444,5 +15444,5 @@
     "totalEstimatedTaxiPax": 1756,
     "wingMatched": 443
   },
-  "overnightUpdatedAt": "2027-01-03T00:45:43+09:00"
+  "overnightUpdatedAt": "2027-01-03T01:01:01+09:00"
 }
