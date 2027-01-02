@@ -1,25 +1,25 @@
 {
- "generatedAt": "2027-01-03T02:03:39+09:00",
+ "generatedAt": "2027-01-03T02:09:47+09:00",
  "unit": "台",
  "bins30End": [
-  "00:33",
-  "01:03",
-  "01:33",
-  "02:03"
+  "00:39",
+  "01:09",
+  "01:39",
+  "02:09"
  ],
  "stalls": {
   "stall1": {
-   "lastHour": 28,
+   "lastHour": 24,
    "last30": 12,
    "bins30": [
-    7,
-    14,
+    8,
     16,
+    12,
     12
    ],
    "countingSince": "2027-01-03T00:00:50+09:00",
    "forecast30": [
-    8,
+    7,
     5
    ],
    "forecastWeights": [
@@ -31,7 +31,7 @@
    "todayHourly": [
     21,
     27,
-    3,
+    4,
     0,
     0,
     0,
@@ -111,8 +111,8 @@
      0.0
     ]
    },
-   "inQueue": 2,
-   "lastFrameAt": "2027-01-03T02:03:23+09:00",
+   "inQueue": 3,
+   "lastFrameAt": "2027-01-03T02:09:28+09:00",
    "status": "ok",
    "forecastEval": {
     "0": {
@@ -127,12 +127,12 @@
   },
   "stall2": {
    "lastHour": 31,
-   "last30": 14,
+   "last30": 16,
    "bins30": [
+    15,
     16,
-    14,
-    17,
-    14
+    15,
+    16
    ],
    "countingSince": "2027-01-03T00:01:51+09:00",
    "forecast30": [
@@ -148,7 +148,7 @@
    "todayHourly": [
     29,
     30,
-    2,
+    7,
     0,
     0,
     0,
@@ -228,8 +228,8 @@
      0.0
     ]
    },
-   "inQueue": 3,
-   "lastFrameAt": "2027-01-03T02:03:23+09:00",
+   "inQueue": 1,
+   "lastFrameAt": "2027-01-03T02:09:28+09:00",
    "status": "ok",
    "forecastEval": {
     "0": {
@@ -243,13 +243,13 @@
    }
   },
   "stall3": {
-   "lastHour": 24,
-   "last30": 13,
+   "lastHour": 23,
+   "last30": 11,
    "bins30": [
-    13,
+    12,
     11,
-    11,
-    13
+    12,
+    11
    ],
    "countingSince": "2027-01-03T00:00:50+09:00",
    "forecast30": [
@@ -265,7 +265,7 @@
    "todayHourly": [
     25,
     24,
-    1,
+    2,
     0,
     0,
     0,
@@ -346,31 +346,31 @@
     ]
    },
    "inQueue": 0,
-   "lastFrameAt": "2027-01-03T02:03:23+09:00",
+   "lastFrameAt": "2027-01-03T02:09:28+09:00",
    "status": "ok",
    "forecastEval": {
     "0": {
      "n": 1632,
-     "mae": 2.14
+     "mae": 2.13
     },
     "1": {
      "n": 1627,
-     "mae": 2.09
+     "mae": 2.1
     }
    }
   },
   "stall4": {
-   "lastHour": 9,
+   "lastHour": 10,
    "last30": 6,
    "bins30": [
-    15,
-    9,
-    3,
+    14,
+    6,
+    4,
     6
    ],
    "countingSince": "2027-01-03T00:00:50+09:00",
    "forecast30": [
-    2,
+    3,
     2
    ],
    "forecastWeights": [
@@ -382,7 +382,7 @@
    "todayHourly": [
     26,
     9,
-    0,
+    1,
     0,
     0,
     0,
@@ -462,8 +462,8 @@
      0.0
     ]
    },
-   "inQueue": 1,
-   "lastFrameAt": "2027-01-03T02:03:23+09:00",
+   "inQueue": 0,
+   "lastFrameAt": "2027-01-03T02:09:27+09:00",
    "status": "ok",
    "forecastEval": {
     "0": {
