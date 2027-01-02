@@ -6485,7 +6485,7 @@
       "terminal": "T1",
       "isInternational": false,
       "scheduledTime": "21:05",
-      "estimatedTime": "01:10",
+      "estimatedTime": "01:24",
       "actualTime": null,
       "status": "不明",
       "aircraftCode": "359",
@@ -15444,5 +15444,5 @@
     "totalEstimatedTaxiPax": 1756,
     "wingMatched": 443
   },
-  "overnightUpdatedAt": "2027-01-03T01:01:01+09:00"
+  "overnightUpdatedAt": "2027-01-03T01:15:47+09:00"
 }
