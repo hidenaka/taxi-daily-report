@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cabis ｜ お申し込み完了</title>
-<script async src="./js/startup.js?b=8aa8f29c6b60"></script>
+<script async src="./js/startup.js?b=09238cd3ad43"></script>
 <link rel="stylesheet" href="css/style.css">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -45,10 +45,10 @@ if ('serviceWorker' in navigator) {
   <a href="index.html" style="display:block;text-align:center;text-decoration:none;color:var(--primary);font-size:13px;">あとで（ホームへ進む）</a>
 </main>
 <script type="module">
-import { renderLegalFooter } from './js/legal-footer.js?b=8aa8f29c6b60';
-import { getSubscription, formatStatus, isPaying } from './js/subscription-state.js?b=8aa8f29c6b60';
-import { clearSubCache } from './js/sub-cache.js?b=8aa8f29c6b60';
-import { requireLogin } from './js/firebase-auth.js?b=8aa8f29c6b60';
+import { renderLegalFooter } from './js/legal-footer.js?b=09238cd3ad43';
+import { getSubscription, formatStatus, isPaying } from './js/subscription-state.js?b=09238cd3ad43';
+import { clearSubCache } from './js/sub-cache.js?b=09238cd3ad43';
+import { requireLogin } from './js/firebase-auth.js?b=09238cd3ad43';
 
 if (!(await requireLogin())) throw new Error('Login required');
 document.body.style.visibility = 'visible';
