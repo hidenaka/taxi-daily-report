@@ -1,20 +1,20 @@
 {
- "generatedAt": "2027-01-03T01:45:05+09:00",
+ "generatedAt": "2027-01-03T01:51:15+09:00",
  "unit": "台",
  "bins30End": [
-  "00:15",
-  "00:45",
-  "01:15",
-  "01:45"
+  "00:21",
+  "00:51",
+  "01:21",
+  "01:51"
  ],
  "stalls": {
   "stall1": {
-   "lastHour": 28,
+   "lastHour": 27,
    "last30": 12,
    "bins30": [
     10,
     11,
-    16,
+    15,
     12
    ],
    "countingSince": "2027-01-03T00:00:50+09:00",
@@ -30,7 +30,7 @@
    "forecastBase": "own",
    "todayHourly": [
     21,
-    22,
+    24,
     0,
     0,
     0,
@@ -83,11 +83,11 @@
    "typicalDays": 42,
    "typicalKind": "all",
    "delayBoost": {
-    "seats": 33613,
+    "seats": 33982,
     "hourly": [
-     15.8,
-     12.4,
-     8.4,
+     16.0,
+     12.6,
+     8.5,
      0.0,
      0.0,
      0.0,
@@ -111,12 +111,12 @@
      0.0
     ]
    },
-   "inQueue": 3,
-   "lastFrameAt": "2027-01-03T01:44:09+09:00",
+   "inQueue": 2,
+   "lastFrameAt": "2027-01-03T01:51:14+09:00",
    "status": "ok",
    "forecastEval": {
     "0": {
-     "n": 1631,
+     "n": 1632,
      "mae": 2.13
     },
     "1": {
@@ -127,12 +127,12 @@
   },
   "stall2": {
    "lastHour": 30,
-   "last30": 13,
+   "last30": 14,
    "bins30": [
-    17,
-    11,
-    17,
-    13
+    14,
+    12,
+    16,
+    14
    ],
    "countingSince": "2027-01-03T00:01:51+09:00",
    "forecast30": [
@@ -147,7 +147,7 @@
    "forecastBase": "own",
    "todayHourly": [
     29,
-    22,
+    25,
     0,
     0,
     0,
@@ -200,11 +200,11 @@
    "typicalDays": 42,
    "typicalKind": "all",
    "delayBoost": {
-    "seats": 33613,
+    "seats": 33982,
     "hourly": [
-     15.8,
-     12.4,
-     8.4,
+     16.0,
+     12.6,
+     8.5,
      0.0,
      0.0,
      0.0,
@@ -228,13 +228,13 @@
      0.0
     ]
    },
-   "inQueue": 3,
-   "lastFrameAt": "2027-01-03T01:44:09+09:00",
+   "inQueue": 2,
+   "lastFrameAt": "2027-01-03T01:51:14+09:00",
    "status": "ok",
    "forecastEval": {
     "0": {
-     "n": 1631,
-     "mae": 2.14
+     "n": 1632,
+     "mae": 2.13
     },
     "1": {
      "n": 1627,
@@ -244,12 +244,12 @@
   },
   "stall3": {
    "lastHour": 23,
-   "last30": 12,
+   "last30": 11,
    "bins30": [
-    16,
+    15,
+    13,
     12,
-    11,
-    12
+    11
    ],
    "countingSince": "2027-01-03T00:00:50+09:00",
    "forecast30": [
@@ -264,7 +264,7 @@
    "forecastBase": "own",
    "todayHourly": [
     25,
-    17,
+    20,
     0,
     0,
     0,
@@ -317,11 +317,11 @@
    "typicalDays": 42,
    "typicalKind": "all",
    "delayBoost": {
-    "seats": 33613,
+    "seats": 33982,
     "hourly": [
-     15.8,
-     12.4,
-     8.4,
+     16.0,
+     12.6,
+     8.5,
      0.0,
      0.0,
      0.0,
@@ -345,12 +345,12 @@
      0.0
     ]
    },
-   "inQueue": 2,
-   "lastFrameAt": "2027-01-03T01:44:09+09:00",
+   "inQueue": 3,
+   "lastFrameAt": "2027-01-03T01:51:14+09:00",
    "status": "ok",
    "forecastEval": {
     "0": {
-     "n": 1631,
+     "n": 1632,
      "mae": 2.14
     },
     "1": {
@@ -361,12 +361,12 @@
   },
   "stall4": {
    "lastHour": 10,
-   "last30": 3,
+   "last30": 7,
    "bins30": [
     17,
     13,
-    6,
-    3
+    3,
+    7
    ],
    "countingSince": "2027-01-03T00:00:50+09:00",
    "forecast30": [
@@ -381,7 +381,7 @@
    "forecastBase": "own",
    "todayHourly": [
     26,
-    5,
+    8,
     0,
     0,
     0,
@@ -434,11 +434,11 @@
    "typicalDays": 42,
    "typicalKind": "all",
    "delayBoost": {
-    "seats": 33613,
+    "seats": 33982,
     "hourly": [
-     15.8,
-     12.4,
-     8.4,
+     16.0,
+     12.6,
+     8.5,
      0.0,
      0.0,
      0.0,
@@ -463,12 +463,12 @@
     ]
    },
    "inQueue": 0,
-   "lastFrameAt": "2027-01-03T01:45:10+09:00",
+   "lastFrameAt": "2027-01-03T01:51:14+09:00",
    "status": "ok",
    "forecastEval": {
     "0": {
      "n": 1632,
-     "mae": 2.26
+     "mae": 2.25
     },
     "1": {
      "n": 1627,

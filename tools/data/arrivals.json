@@ -4742,7 +4742,7 @@
       "terminal": "T1",
       "isInternational": false,
       "scheduledTime": "23:00",
-      "estimatedTime": "23:00",
+      "estimatedTime": "02:57",
       "actualTime": null,
       "status": "不明",
       "aircraftCode": "359",
@@ -4750,7 +4750,7 @@
       "loadFactor": 0.75,
       "loadFactorSource": "route",
       "estimatedPax": 277,
-      "lobbyExitTime": "23:15",
+      "lobbyExitTime": null,
       "reachRate": 0.92,
       "reachTier": "high",
       "estimatedTaxiPax": 7,
@@ -4761,7 +4761,8 @@
       "taxiLightningBoost": 1,
       "taxiClamped": false,
       "wing": "南",
-      "poolLane": 1
+      "poolLane": 1,
+      "overnightActual": false
     },
     {
       "flightNumber": "JL542",
@@ -6486,8 +6487,8 @@
       "isInternational": false,
       "scheduledTime": "21:05",
       "estimatedTime": "01:26",
-      "actualTime": null,
-      "status": "不明",
+      "actualTime": "01:37",
+      "status": "到着",
       "aircraftCode": "359",
       "seatCount": 369,
       "loadFactor": 0.82,
@@ -6505,7 +6506,7 @@
       "taxiClamped": false,
       "wing": "南",
       "poolLane": 1,
-      "overnightActual": false
+      "overnightActual": true
     },
     {
       "flightNumber": "JL920",
@@ -15445,5 +15446,5 @@
     "totalEstimatedTaxiPax": 1756,
     "wingMatched": 443
   },
-  "overnightUpdatedAt": "2027-01-03T01:30:57+09:00"
+  "overnightUpdatedAt": "2027-01-03T01:45:45+09:00"
 }
