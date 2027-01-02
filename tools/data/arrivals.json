@@ -4743,8 +4743,8 @@
       "isInternational": false,
       "scheduledTime": "23:00",
       "estimatedTime": "02:56",
-      "actualTime": null,
-      "status": "不明",
+      "actualTime": "03:05",
+      "status": "到着",
       "aircraftCode": "359",
       "seatCount": 369,
       "loadFactor": 0.75,
@@ -4762,7 +4762,7 @@
       "taxiClamped": false,
       "wing": "南",
       "poolLane": 1,
-      "overnightActual": false
+      "overnightActual": true
     },
     {
       "flightNumber": "JL542",
@@ -15447,5 +15447,5 @@
     "totalEstimatedTaxiPax": 1756,
     "wingMatched": 443
   },
-  "overnightUpdatedAt": "2027-01-03T03:01:02+09:00"
+  "overnightUpdatedAt": "2027-01-03T03:15:40+09:00"
 }
