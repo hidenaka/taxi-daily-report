@@ -3549,7 +3549,7 @@
       "terminal": "T1",
       "isInternational": false,
       "scheduledTime": "22:25",
-      "estimatedTime": "00:14",
+      "estimatedTime": "00:20",
       "actualTime": null,
       "status": "不明",
       "aircraftCode": "73H",
@@ -4652,7 +4652,7 @@
       "terminal": "T1",
       "isInternational": false,
       "scheduledTime": "21:15",
-      "estimatedTime": "00:16",
+      "estimatedTime": "00:22",
       "actualTime": null,
       "status": "不明",
       "aircraftCode": "359",
@@ -4713,8 +4713,8 @@
       "isInternational": false,
       "scheduledTime": "22:40",
       "estimatedTime": "00:03",
-      "actualTime": null,
-      "status": "不明",
+      "actualTime": "00:12",
+      "status": "到着",
       "aircraftCode": "763",
       "seatCount": 270,
       "loadFactor": 0.75,
@@ -4732,7 +4732,7 @@
       "taxiClamped": false,
       "wing": "北",
       "poolLane": 2,
-      "overnightActual": false
+      "overnightActual": true
     },
     {
       "flightNumber": "JL530",
@@ -6634,14 +6634,14 @@
       "isInternational": false,
       "scheduledTime": "22:00",
       "estimatedTime": "23:57",
-      "actualTime": null,
-      "status": "不明",
+      "actualTime": "00:14",
+      "status": "到着",
       "aircraftCode": "763",
       "seatCount": 270,
       "loadFactor": 0.75,
       "loadFactorSource": "route",
       "estimatedPax": 203,
-      "lobbyExitTime": "24:12",
+      "lobbyExitTime": null,
       "reachRate": 0.4,
       "reachTier": "low",
       "estimatedTaxiPax": 61,
@@ -6652,7 +6652,8 @@
       "taxiLightningBoost": 1,
       "taxiClamped": false,
       "wing": "北",
-      "poolLane": 2
+      "poolLane": 2,
+      "overnightActual": true
     },
     {
       "flightNumber": "JL980",
@@ -15443,5 +15444,5 @@
     "totalEstimatedTaxiPax": 1756,
     "wingMatched": 443
   },
-  "overnightUpdatedAt": "2027-01-03T00:15:53+09:00"
+  "overnightUpdatedAt": "2027-01-03T00:30:54+09:00"
 }
