@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cabis ｜ 詳細</title>
-<script async src="./js/startup.js?b=e18271eaab4c"></script>
+<script async src="./js/startup.js?b=89475efeb6ca"></script>
 <link rel="stylesheet" href="css/style.css">
 <style>
 .kpi-row { display: flex; gap: 8px; }
@@ -100,13 +100,13 @@ if (location.hostname.includes('-dev')) {
 </main>
 <div id="navHost"></div>
 <script type="module">
-import { renderBottomNav, formatYen, formatDate } from './js/app.js?b=e18271eaab4c';
-import { getDrive, listFiles, saveDriveSafe, deleteDrive } from './js/storage.js?b=e18271eaab4c';
-import { calcDailySales } from './js/payroll.js?b=e18271eaab4c';
-import { calcTimeBreakdown, hourlyActivity, calcPeriodBreakdown, calcZoneBreakdown, getShiftZones, PERIOD_LABELS, formatMin, timeToMinutes, isSummaryOnly } from './js/chart-helpers.js?b=e18271eaab4c';
-import { weatherEmoji } from './js/weather.js?b=e18271eaab4c';
-import { renderLegalFooter } from './js/legal-footer.js?b=e18271eaab4c';
-import { enforceAccess } from './js/access-control.js?b=e18271eaab4c';
+import { renderBottomNav, formatYen, formatDate } from './js/app.js?b=89475efeb6ca';
+import { getDrive, listFiles, saveDriveSafe, deleteDrive } from './js/storage.js?b=89475efeb6ca';
+import { calcDailySales } from './js/payroll.js?b=89475efeb6ca';
+import { calcTimeBreakdown, hourlyActivity, calcPeriodBreakdown, calcZoneBreakdown, getShiftZones, PERIOD_LABELS, formatMin, timeToMinutes, isSummaryOnly } from './js/chart-helpers.js?b=89475efeb6ca';
+import { weatherEmoji } from './js/weather.js?b=89475efeb6ca';
+import { renderLegalFooter } from './js/legal-footer.js?b=89475efeb6ca';
+import { enforceAccess } from './js/access-control.js?b=89475efeb6ca';
 
 if (!(await enforceAccess('core'))) {
   throw new Error('access-denied: redirected');

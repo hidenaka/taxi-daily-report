@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Cabis ｜ IC判定</title>
-<script async src="../js/startup.js?b=e18271eaab4c"></script>
+<script async src="../js/startup.js?b=89475efeb6ca"></script>
   <link rel="stylesheet" href="css/style.css">
   <link rel="icon" type="image/png" sizes="180x180" href="icon-180.png">
   <link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">
@@ -25,7 +25,7 @@
   <button type="button" style="min-height:44px;padding:0 18px" onclick="location.reload()">再読み込み</button>
 </div>
   <script type="module">
-    import { enforceAccess } from '../js/access-control.js?b=e18271eaab4c';
+    import { enforceAccess } from '../js/access-control.js?b=89475efeb6ca';
     if (!(await enforceAccess('core', { redirect: '../subscribe.html' }))) {
       throw new Error('access-denied: redirected');
     }
@@ -38,7 +38,7 @@
     <a href="arrivals.html" class="app-tab">✈ 空港ツール</a>
     <a href="stands.html" id="tab-stands" class="app-tab" style="display:none">📍 乗り場</a>
   </nav>
-  <script type="module" src="js/stands-tab.js?b=e18271eaab4c"></script>
+  <script type="module" src="js/stands-tab.js?b=89475efeb6ca"></script>
   <main class="app">
     <div style="padding:6px 12px 0;">
       <button class="help-video-btn" data-help-video="ic-route" type="button">▶ 使い方（15秒）</button>
@@ -86,13 +86,15 @@
       <div class="fav-chips" id="exit-fav-chips"></div>
       <div class="ic-search" id="exit-search">
         <div class="search-label">🔍 別のICを検索</div>
-        <input type="text" id="inp-exit-ic" list="ic-list-all"
+        <input type="text" id="inp-exit-ic" list="ic-list-exit"
                placeholder="IC名で検索" autocomplete="off" class="input-search">
         <div class="hint" id="exit-ic-hint"></div>
       </div>
     </section>
 
     <datalist id="ic-list-all"></datalist>
+    <datalist id="ic-list-exit"></datalist>
+    <div id="local-roads" hidden></div>
 
     <!-- 経路の内部state（画面非表示・app.jsが参照） -->
     <section class="route-select" hidden>
@@ -152,7 +154,7 @@
     </section>
   </main>
 
-  <script type="module" src="js/app.js?v=20250430"></script>
+  <script type="module" src="js/app.js?v=20270102"></script>
   <script>
     // Keep tab navigation inside standalone/PWA mode on iOS (prevents kick-out to Safari)
     document.querySelectorAll('.app-tab').forEach(a => {
@@ -165,8 +167,8 @@
   </script>
   <div id="navHost"></div>
   <script type="module">
-    import { renderBottomNav } from '../js/app.js?b=e18271eaab4c';
-    import '../js/help-video.js?b=e18271eaab4c';
+    import { renderBottomNav } from '../js/app.js?b=89475efeb6ca';
+    import '../js/help-video.js?b=89475efeb6ca';
     document.getElementById('navHost').innerHTML = renderBottomNav('tools', '../');
   </script>
 </body>

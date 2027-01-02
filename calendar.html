@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cabis ｜ カレンダー</title>
-<script async src="./js/startup.js?b=e18271eaab4c"></script>
+<script async src="./js/startup.js?b=89475efeb6ca"></script>
 <link rel="stylesheet" href="css/style.css">
 <style>
 .cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; margin-top: 6px; }
@@ -83,8 +83,8 @@ if (location.hostname.includes('-dev')) {
 </main>
 <div id="navHost"></div>
 <script type="module">
-import { renderBottomNav, formatYen, todayIso, toLocalIso, currentBillingPeriod, getBillingPeriodRange, formatBillingPeriod, shiftBillingPeriod } from './js/app.js?b=e18271eaab4c';
-import { getConfig, saveConfig, getDrivesForMonth } from './js/storage.js?b=e18271eaab4c';
+import { renderBottomNav, formatYen, todayIso, toLocalIso, currentBillingPeriod, getBillingPeriodRange, formatBillingPeriod, shiftBillingPeriod } from './js/app.js?b=89475efeb6ca';
+import { getConfig, saveConfig, getDrivesForMonth } from './js/storage.js?b=89475efeb6ca';
 import {
   getShiftStateForDate,
   cycleShiftState,
@@ -92,11 +92,11 @@ import {
   getPlannedVehicle,
   pruneOrphanVehicles,
   countMonthlyShifts,
-} from './js/planned-shifts.js?b=e18271eaab4c';
-import { renderLegalFooter } from './js/legal-footer.js?b=e18271eaab4c';
-import { enforceAccess } from './js/access-control.js?b=e18271eaab4c';
-import './js/help-video.js?b=e18271eaab4c';
-import { showLoadError } from './js/load-error-banner.js?b=e18271eaab4c';
+} from './js/planned-shifts.js?b=89475efeb6ca';
+import { renderLegalFooter } from './js/legal-footer.js?b=89475efeb6ca';
+import { enforceAccess } from './js/access-control.js?b=89475efeb6ca';
+import './js/help-video.js?b=89475efeb6ca';
+import { showLoadError } from './js/load-error-banner.js?b=89475efeb6ca';
 
 if (!(await enforceAccess('core'))) {
   throw new Error('access-denied: redirected');
